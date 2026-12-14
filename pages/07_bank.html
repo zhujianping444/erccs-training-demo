@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>题库管理 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="bank" data-env="考试沙箱 · 独立部署" data-crumb="考核端 / 题库管理" data-user="周立群" data-post="题库管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>题库管理</h1>
+          <div class="sub">80 道分级题目按初级、中级、高级三池管理，每题绑定团标条款与任务号；考纲字段与判分字段分离，发布后版本锁定，修改须升版并留痕。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">批量导入</a>
+          <a class="btn" href="#">导出题库</a>
+          <a class="btn pri" href="#">新增题目</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">题目总数</div><div class="vl">80</div><div class="ft"><b>3</b> 个等级池</div></div>
+        <div class="stat"><div class="lb">条款覆盖</div><div class="vl">48<small>条</small></div><div class="ft">团标条款覆盖率 <b>92%</b></div></div>
+        <div class="stat water"><div class="lb">本季新增</div><div class="vl">12</div><div class="ft">审核通过 <b>9</b> · 待审 3</div></div>
+        <div class="stat amber"><div class="lb">题目版本</div><div class="vl">V2.3</div><div class="ft">锁定 <b>12-10</b> · 不可删</div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>题目清单</h3>
+          <div class="right">
+            <span class="seg"><button class="on">全部 80</button><button>初级 20</button><button>中级 34</button><button>高级 26</button></span>
+          </div>
+        </div>
+        <div class="flex between center mb12 wrap gap8">
+          <div class="chips">
+            <span class="chip on">全部场景</span><span class="chip">森林草原火灾</span><span class="chip">防汛</span><span class="chip">地震</span><span class="chip">通用</span>
+          </div>
+          <div class="flex gap8 center">
+            <div class="search" style="width:240px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="6.4" stroke-width="1.3"/><path d="m16 16 4 4" stroke-width="1.3"/></svg>
+              <input class="input" placeholder="编号 / 名称 / 条款号 / 知识点">
+            </div>
+            <span class="xs dim">按更新时间倒序</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="tb nowrap2 tight">
+            <thead><tr><th>题目编号</th><th>题目名称</th><th>等级</th><th>场景</th><th>考核形式</th><th class="num">限时</th><th>条款映射</th><th>状态</th><th style="width:76px"></th></tr></thead>
+            <tbody>
+              <tr><td class="mono">SEN-J-T01-01</td><td class="strong">接警初判与报到：5 分钟内下达首批起飞指令</td><td><span class="lvl j">初级</span></td><td>森林草原火灾</td><td>桌面推演</td><td class="num">15</td><td class="mono">6.1 / T01</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">SEN-J-T01-02</td><td class="strong">火警初报任务书 5W1H+D 拟制与复述确认</td><td><span class="lvl j">初级</span></td><td>森林草原火灾</td><td>桌面推演</td><td class="num">15</td><td class="mono">6.1 / T01</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">SEN-J-T01-03</td><td class="strong">首批回传画面 3 分钟内口头态势判断与兵力建议</td><td><span class="lvl j">初级</span></td><td>森林草原火灾</td><td>桌面推演</td><td class="num">20</td><td class="mono">6.2 / T01</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">FLO-J-T02-01</td><td class="strong">巡堤查险 OBSERVE 七步结构化观察</td><td><span class="lvl j">初级</span></td><td>防汛</td><td>桌面推演</td><td class="num">15</td><td class="mono">6.4 / T02</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">EQK-J-T03-01</td><td class="strong">滑坡体情报 Level A/B/C 标注与上报措辞</td><td><span class="lvl j">初级</span></td><td>地震</td><td>桌面推演</td><td class="num">15</td><td class="mono">6.5 / T03</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">SEN-Z-T06-01</td><td class="strong">双机组任务拆分与航线分配</td><td><span class="lvl z">中级</span></td><td>森林草原火灾</td><td>实景实操</td><td class="num">25</td><td class="mono">7.2 / T06</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">SEN-Z-T06-03</td><td class="strong">双机组协同起飞指令与频道纪律</td><td><span class="lvl z">中级</span></td><td>森林草原火灾</td><td>实景实操</td><td class="num">25</td><td class="mono">7.2 / T06</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">SEN-Z-T07-04</td><td class="strong">火线走向预判与兵力前置建议</td><td><span class="lvl z">中级</span></td><td>森林草原火灾</td><td>桌面推演</td><td class="num">30</td><td class="mono">7.3 / T07</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">FLO-Z-T08-04</td><td class="strong">地面报“无异常”与航拍管涌群矛盾复核</td><td><span class="lvl z">中级</span></td><td>防汛</td><td>桌面推演</td><td class="num">25</td><td class="mono">7.5 / T08</td><td><span class="tag a">待审核</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">EQK-G-T11-01</td><td class="strong">特大地震“三断”条件下降级指挥</td><td><span class="lvl g">高级</span></td><td>地震</td><td>实景实操</td><td class="num">40</td><td class="mono">8.4 / T11</td><td><span class="tag g">已启用</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+              <tr><td class="mono">GEN-G-T00-03</td><td class="strong">担任考评员实施初级科目评分与判定</td><td><span class="lvl g">高级</span></td><td>通用</td><td>实景实操</td><td class="num">30</td><td class="mono">9.2 / T00</td><td><span class="tag n">草稿</span></td><td><div class="tb-actions"><a href="#">编辑</a><a class="dim" href="#">日志</a></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="flex between center mt12">
+          <span class="xs dim">显示 1 至 10 条，共 80 条 · 每页 10 条</span>
+          <div class="flex gap6"><span class="btn sm">上一页</span><span class="btn sm pri">1</span><span class="btn sm">2</span><span class="btn sm">3</span><span class="btn sm">下一页</span></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 题库管理</span><span>初级 20 · 中级 34 · 高级 26 · 共 80 题</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

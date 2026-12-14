@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>组卷与试卷 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="paper" data-env="考试沙箱 · 独立部署" data-crumb="考核端 / 组卷与试卷" data-user="周立群" data-post="题库管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>组卷与试卷</h1>
+          <div class="sub">按等级、场景与能力维度从题池组卷，分值权重、限时与一票否决规则可配置且可复现；同一试卷版本绑定同一评分规则版本，考后不随题库变动而改变。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">另存为草稿</a>
+          <a class="btn" href="#">预览考生端</a>
+          <a class="btn pri" href="#">发布试卷</a>
+        </div>
+      </div>
+
+      <div class="grid" style="grid-template-columns:minmax(0,0.82fr) minmax(0,1fr)">
+
+        <div class="card">
+          <div class="card-head"><h3>组卷规则</h3><div class="right"><span class="tag a">编辑中</span></div></div>
+
+          <div class="field mb12">
+            <label>试卷名称</label>
+            <input class="input" value="森林草原防火专项 · 中级实操卷（A 卷）">
+          </div>
+
+          <div class="form-row mb12">
+            <div class="field" style="flex:1"><label>等级</label>
+              <div class="seg"><button>初级</button><button class="on">中级</button><button>高级</button></div>
+            </div>
+            <div class="field" style="width:104px"><label>总分</label><input class="input" value="100"></div>
+            <div class="field" style="width:104px"><label>限时（分）</label><input class="input" value="120"></div>
+          </div>
+
+          <div class="xs dim mb8">抽题规则</div>
+          <table class="tb" style="margin-bottom:10px">
+            <thead><tr><th>题组</th><th class="num">题数</th><th class="num">单题分值</th><th class="num">小计</th></tr></thead>
+            <tbody>
+              <tr><td>客观题（单选 / 判断）</td><td class="num">20</td><td class="num">1.0</td><td class="num">20</td></tr>
+              <tr><td>想定推演题</td><td class="num">3</td><td class="num">15.0</td><td class="num">45</td></tr>
+              <tr><td>指令与复述题</td><td class="num">3</td><td class="num">8.0</td><td class="num">24</td></tr>
+              <tr><td>内业文书题</td><td class="num">1</td><td class="num">11.0</td><td class="num">11</td></tr>
+            </tbody>
+          </table>
+
+          <div class="flex between center mb8"><span class="xs dim">已选分值</span><span class="sm mono" style="color:var(--brand)">100 / 100</span></div>
+          <div class="bar mb12"><i style="width:100%"></i></div>
+
+          <div class="flex between center mb8"><span class="xs dim">一票否决规则</span><span class="xs dim">4 项已启用</span></div>
+          <div class="tag-row mb12"><span class="tag r">违规指令</span><span class="tag r">拒绝安全叫停</span><span class="tag r">伪造数据</span><span class="tag r">违反飞管法规</span></div>
+
+          <div class="notice good">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12l4 4 10-9" stroke-width="1.5"/></svg>
+            <span>规则校验通过：分值合计 100，题量 27，覆盖率 92%，无重复题目。</span>
+          </div>
+        </div>
+
+        <div class="flex col gap12">
+          <div class="card">
+            <div class="card-head">
+              <h3>试卷结构</h3>
+              <span class="cap">按分幕释放，逐幕计分</span>
+              <div class="right"><span class="tag line">5 幕 · 27 题</span></div>
+            </div>
+            <div class="paper-sec">
+              <div class="ps-head"><span class="ps-no">第一幕</span><span class="ps-nm">接警与首批起飞</span><span class="ps-t">T+0 至 T+8</span><span class="ps-s">18 分</span></div>
+              <div class="ps-body">客观题 6 · 推演题 1（首批起飞指令时限 5 分钟，机器客观判）</div>
+            </div>
+            <div class="paper-sec">
+              <div class="ps-head"><span class="ps-no">第二幕</span><span class="ps-nm">情报融合与置信度标注</span><span class="ps-t">T+8 至 T+20</span><span class="ps-s">20 分</span></div>
+              <div class="ps-body">客观题 5 · 推演题 1（CPC 三级标注，人工复核 30%）</div>
+            </div>
+            <div class="paper-sec on">
+              <div class="ps-head"><span class="ps-no">第三幕</span><span class="ps-nm">火线走向与兵力前置</span><span class="ps-t">T+20 至 T+45</span><span class="ps-s">24 分</span></div>
+              <div class="ps-body">推演题 1 · 指令题 1（含压力注入：风向突变，考核重估与撤离触发）</div>
+            </div>
+            <div class="paper-sec">
+              <div class="ps-head"><span class="ps-no">第四幕</span><span class="ps-nm">电量取舍与协同</span><span class="ps-t">T+45 至 T+80</span><span class="ps-s">23 分</span></div>
+              <div class="ps-body">客观题 6 · 指令题 1（电量 20% 与新火头取舍，否决项监控）</div>
+            </div>
+            <div class="paper-sec">
+              <div class="ps-head"><span class="ps-no">第五幕</span><span class="ps-nm">文书与复盘</span><span class="ps-t">T+80 至 T+120</span><span class="ps-s">15 分</span></div>
+              <div class="ps-body">文书题 1 · 客观题 3（火情报告七要素，时限锁定）</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>评分规则绑定</h3><div class="right"><span class="tag line">规则版本 R-2.1</span></div></div>
+            <div class="kv" style="grid-template-columns:70px 1fr">
+              <dt>客观判</dt><dd>时限、要素完整性、状态确认间隔、禁用措辞</dd>
+              <dt>主观判</dt><dd>态势判断、优先级取舍、团队协同（双评取均）</dd>
+              <dt>否决判</dt><dd>四类否决硬拦截，命中即不达标并终止计分</dd>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt12">
+        <div class="card-head"><h3>试卷版本</h3><span class="cap">发布后不可删除，历史场次引用原版本</span><div class="right"><a class="more xs dim" href="#">版本对比</a></div></div>
+        <table class="tb">
+          <thead><tr><th>版本</th><th>试卷名称</th><th>规则版本</th><th class="num">题量</th><th class="num">总分</th><th>状态</th><th>发布时间</th><th>使用场次</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">V2.1</td><td class="strong">森林草原防火专项 · 中级实操卷（A 卷）</td><td class="mono">R-2.1</td><td class="num">27</td><td class="num">100</td><td><span class="tag a">编辑中</span></td><td class="mono">—</td><td class="mono">0</td></tr>
+            <tr><td class="mono">V2.0</td><td>森林草原防火专项 · 中级实操卷（A 卷）</td><td class="mono">R-2.0</td><td class="num">25</td><td class="num">100</td><td><span class="tag g">已发布</span></td><td class="mono">2026-11-28</td><td class="mono">3</td></tr>
+            
+          </tbody>
+        </table>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 组卷与试卷</span><span>规则可配置可复现，历史场次引用原版本</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .paper-sec{border:1px solid var(--line);border-radius:6px;margin-bottom:7px;overflow:hidden;background:#fff}
+  .paper-sec.on{border-color:#bcd2c6;background:#f8fbf8}
+  .ps-head{display:flex;align-items:center;gap:9px;padding:8px 11px;border-bottom:1px solid var(--line-2)}
+  .ps-no{font-family:var(--mono);font-size:10px;color:var(--ink-4)}
+  .ps-nm{font-size:12px;font-weight:600;color:var(--ink)}
+  .ps-t{font-size:10px;color:var(--ink-4);font-family:var(--mono);margin-left:auto}
+  .ps-s{font-size:11px;color:var(--brand-2);font-family:var(--mono);background:var(--brand-soft);padding:1px 6px;border-radius:3px}
+  .ps-body{padding:6px 11px 8px;font-size:10.5px;color:var(--ink-3);line-height:1.7}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

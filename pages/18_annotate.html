@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>分步讲解与标注 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="annotate" data-env="教学沙箱 · 独立部署" data-crumb="教学端 / 分步讲解与标注" data-user="李文博" data-post="授课教师" data-avatar="李">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>分步讲解与知识点标注</h1>
+          <div class="sub">每个演示步骤绑定教材章节与知识点编号，讲解面板同步展示知识点、操作要点与易错点；术语浮窗、方法论命名与语音字幕随步骤切换。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="03_course.html">教材章节</a>
+          <a class="btn" href="#">讲解笔记模板</a>
+          <a class="btn pri" href="04_teach.html">回到演示</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">当前步骤</div><div class="vl">03<small>/ 5 步</small></div><div class="ft">复述确认与闭环</div></div>
+        <div class="stat"><div class="lb">已绑定知识点</div><div class="vl">8<small>个</small></div><div class="ft">本章共 <b>12</b> 个知识点</div></div>
+        <div class="stat"><div class="lb">术语条目</div><div class="vl">126</div><div class="ft">浮窗可用 <b>118</b> · 待校 8</div></div>
+        <div class="stat amber"><div class="lb">易错点提示</div><div class="vl">4<small>条</small></div><div class="ft">本步触发 <b>1</b> 条</div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>步骤与知识点映射</h3>
+            <span class="cap">SEN-Z-T06 · 双机组协同与航线分配</span>
+            <div class="right"><span class="tag g">已绑定 8/8</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>步骤</th><th>章节 / 知识点</th><th>讲解要点</th><th>易错点</th><th>标注</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">01</td><td class="strong">6.1 / K06-01 火场态势判读</td><td>火线走向随坡度与风向变化</td><td class="dim">把烟羽方向当火头方向</td><td><span class="tag g">已标注</span></td></tr>
+                <tr><td class="mono">02</td><td class="strong">2.4 / K02-06 任务七要素</td><td>5W1H+D 逐项核对，缺项不得起飞</td><td class="dim">漏掉时限与撤离位置</td><td><span class="tag g">已标注</span></td></tr>
+                <tr style="background:#f7faf7"><td class="mono">03</td><td class="strong">9.1 / K09-02 指令复述确认</td><td>下达、复述、回读三步闭环，差异须当场纠正</td><td class="dim">只复述不复核，未复述即执行</td><td><span class="tag a">讲解中</span></td></tr>
+                <tr><td class="mono">04</td><td class="strong">6.2 / K06-03 航迹回传判读</td><td>坐标保留两位小数，与格网编号一并报读</td><td class="dim">坐标省略格网前缀</td><td><span class="tag n">待标注</span></td></tr>
+                <tr><td class="mono">05</td><td class="strong">7.2 / K07-04 情报置信度</td><td>CPC 三级判据：来源、时效、可交叉验证</td><td class="dim">全部标为 A 级</td><td><span class="tag n">待标注</span></td></tr>
+                <tr><td class="mono">06</td><td class="strong">6.1 / K06-02 火线走向修正</td><td>风向与火线夹角小于 30 度时优先侧翼</td><td class="dim">忽略山谷局地风</td><td><span class="tag n">待标注</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="flex between center mt12">
+            <div class="flex gap8">
+              <a class="btn sm" href="#">批量关联知识点</a>
+              <a class="btn sm" href="#">导出映射表</a>
+            </div>
+            <span class="xs dim">标注变更写入教学日志，可按步骤回溯</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>讲解面板 · 第 03 步</h3><div class="right"><span class="tag line">学员端同步</span></div></div>
+          <div class="step-tag"><span class="mono">STEP 03</span><b>复述确认与闭环</b></div>
+          <div class="xs dim mt8">知识点</div>
+          <div class="kn-box">
+            <div class="flex between center"><b class="xs">K09-02 三步复述法</b><span class="tag b mono">9.1 节</span></div>
+            <div class="xs dim" style="margin-top:4px;line-height:1.65">下达方按“任务、限制、回报”三段下达；受令方逐段复述；下达方回读关键项并确认无差异后方可执行。</div>
+          </div>
+          <div class="xs dim mt12">操作要点</div>
+          <div class="pt-list">
+            <div class="pt"><i>1</i><span>指令含任务、区域、时限、回报四项</span></div>
+            <div class="pt"><i>2</i><span>受令方复述后由下达方逐项回读</span></div>
+            <div class="pt"><i>3</i><span>存在差异即时更正，更正后重新复述</span></div>
+          </div>
+          <div class="notice warn mt12" style="font-size:10.5px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 4 21 19.5H3L12 4Z" stroke-width="1.3"/><path d="M12 9.5v4M12 16.4v.1" stroke-width="1.4"/></svg>
+            <span>易错点：未复述即执行，或复述后未回读关键项。此步一旦缺失，后续三步的协同结论全部作废。</span>
+          </div>
+          <div class="flex between center mt12 xs">
+            <span class="dim">术语浮窗</span>
+            <span class="flex gap6"><span class="tag line">复述确认</span><span class="tag line">回读</span><span class="tag line">指令闭环</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>语音合成与字幕</h3><div class="right"><span class="pill"><i class="dot"></i>已启用</span></div></div>
+          <div class="kv">
+            <dt>讲解音色</dt><dd>男声 · 沉稳（教学标准音）</dd>
+            <dt>语速</dt><dd>1.0 倍 · 关键句自动降速</dd>
+            <dt>字幕</dt><dd>学员端同步显示 · 可导出 SRT</dd>
+            <dt>静音段落</dt><dd>由教师手动标记，不计入时长</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>多语言术语对照</h3><span class="cap">当前 126 条</span></div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>中文</th><th>英文</th><th>日文</th></tr></thead>
+              <tbody>
+                <tr><td class="strong">复述确认</td><td class="mono">read-back</td><td class="mono">復唱確認</td></tr>
+                <tr><td class="strong">火线</td><td class="mono">fire front</td><td class="mono">火線</td></tr>
+                <tr><td class="strong">三断</td><td class="mono">triple outage</td><td class="mono">三者断絶</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>学员讲解笔记模板</h3><div class="right"><a class="more xs dim" href="05_train.html">跟练</a></div></div>
+          <div class="list sm">
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">步骤要点卡（单步）</div><div class="t2">知识点 · 要点 · 易错点 三栏</div></div><div class="rt"><span class="tag line">4 步</span></div></div>
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">方法论留痕卡</div><div class="t2">OBSERVE 七步 · CPC 判据</div></div><div class="rt"><span class="tag line">3 步</span></div></div>
+            <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">协同复盘卡</div><div class="t2">双机组分工 · 频道纪律</div></div><div class="rt"><span class="tag line">2 步</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 分步讲解与标注</span><span>步骤与知识点一一绑定，讲解内容随步骤切换</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .step-tag{display:flex;align-items:center;gap:8px;padding:6px 9px;background:#f5f8f4;border-radius:4px;font-size:12px}
+  .step-tag .mono{font-size:9.5px;color:var(--brand);letter-spacing:.1em}
+  .kn-box{margin-top:4px;padding:6px 9px;border:1px solid var(--line);border-left:2px solid var(--brand);border-radius:4px}
+  .pt-list{margin-top:4px;display:flex;flex-direction:column;gap:3px}
+  .pt{display:flex;gap:7px;font-size:11.5px;color:var(--ink-2);line-height:1.55}
+  .pt i{flex:0 0 15px;height:15px;border-radius:50%;background:#eef2ec;color:var(--brand);font-style:normal;
+    font-size:9px;display:grid;place-items:center;margin-top:2px}
+</style>
+<style>/* compact */
+  .card{padding:11px 14px}
+  .tb td{padding:4px 10px}
+  .tb th{padding:5px 10px}
+  .bar-row{margin-bottom:5px}
+  .card-head{margin-bottom:8px}
+  .foot{padding-top:7px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

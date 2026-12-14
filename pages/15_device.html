@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>设备与链路 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="device" data-env="教学沙箱 · 独立部署" data-crumb="数据与保障 / 设备与链路" data-user="孙铭" data-post="技术保障" data-avatar="孙">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>设备与链路</h1>
+          <div class="sub">无人机、图传、Mesh 节点、卫星与北斗终端的在线状态与链路质量。教学与考试共用一套设备台账，演练可一键切换“三断”条件验证降级指挥流程。</div>
+        </div>
+        <div class="head-actions">
+          <span class="seg"><button class="on">常规</button><button>三断演练</button></span>
+          <a class="btn" href="#">导出设备台账</a>
+          <a class="btn pri" href="#">设备接入</a>
+        </div>
+      </div>
+
+      <div class="grid g5 mb12">
+        <div class="stat brand"><div class="lb">在线设备</div><div class="vl">28<small>/ 32</small></div><div class="ft"><b>4</b> 台离线 · 2 台维护</div></div>
+        <div class="stat ok"><div class="lb">图传正常</div><div class="vl">26</div><div class="ft">最低码率 <b>2.4 Mbps</b></div></div>
+        <div class="stat water"><div class="lb">Mesh 节点</div><div class="vl">6</div><div class="ft">2 跳 · 端到端时延 42ms</div></div>
+        <div class="stat amber"><div class="lb">卫星链路</div><div class="vl">32<small>%</small></div><div class="ft">带宽受限 · 建议降码率</div></div>
+        <div class="stat"><div class="lb">北斗短报文</div><div class="vl">正常</div><div class="ft">今日发送 <b>146</b> 条</div></div>
+      </div>
+
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) 342px">
+
+        <div class="card">
+          <div class="card-head">
+            <h3>设备状态</h3>
+            <span class="cap">按最近上报时间排序</span>
+            <div class="right">
+              <span class="seg"><button class="on">全部 32</button><button>无人机</button><button>终端</button><button>中继</button></span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb">
+              <thead><tr><th>设备</th><th>类型</th><th>所属</th><th>状态</th><th>最近上报</th><th class="num">电量</th><th>图传</th><th>位置</th><th style="width:60px"></th></tr></thead>
+              <tbody>
+                <tr><td class="strong">UAV-02</td><td>六旋翼</td><td>森防 1 中队</td><td><span class="tag g">在线</span></td><td class="mono">14:58:41</td><td class="num">68%</td><td><span class="tag g">正常</span></td><td class="mono">松岭镇北</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">UAV-05</td><td>固定翼</td><td>森防 1 中队</td><td><span class="tag g">在线</span></td><td class="mono">14:58:38</td><td class="num">41%</td><td><span class="tag a">弱</span></td><td class="mono">火线东段</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">MESH-N03</td><td>Mesh 中继</td><td>指挥车</td><td><span class="tag g">在线</span></td><td class="mono">14:58:30</td><td class="num">—</td><td><span class="tag g">正常</span></td><td class="mono">七道梁</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">SAT-01</td><td>卫星便携站</td><td>前指</td><td><span class="tag a">受限</span></td><td class="mono">14:57:12</td><td class="num">—</td><td><span class="tag a">32%</span></td><td class="mono">前指营地</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">BD-014</td><td>北斗终端</td><td>1 中队</td><td><span class="tag g">在线</span></td><td class="mono">14:58:05</td><td class="num">86%</td><td><span class="tag n">无图传</span></td><td class="mono">红岭子</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">PAD-21</td><td>指挥平板</td><td>指挥员</td><td><span class="tag g">在线</span></td><td class="mono">14:58:44</td><td class="num">74%</td><td><span class="tag g">正常</span></td><td class="mono">前指营地</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">UAV-08</td><td>多旋翼</td><td>2 中队</td><td><span class="tag r">离线</span></td><td class="mono">14:41:02</td><td class="num">—</td><td><span class="tag n">断</span></td><td class="mono">桦树沟</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">MESH-N05</td><td>Mesh 中继</td><td>指挥车</td><td><span class="tag n">维护</span></td><td class="mono">13:20:18</td><td class="num">—</td><td><span class="tag n">—</span></td><td class="mono">库房</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">CAM-03</td><td>布控球</td><td>3 中队</td><td><span class="tag g">在线</span></td><td class="mono">14:58:20</td><td class="num">52%</td><td><span class="tag g">正常</span></td><td class="mono">南岔河</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">MESH-N06</td><td>Mesh 中继</td><td>1 中队</td><td><span class="tag g">在线</span></td><td class="mono">14:58:19</td><td class="num">—</td><td><span class="tag g">正常</span></td><td class="mono">白桦岭</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+                <tr><td class="strong">BD-014</td><td>北斗终端</td><td>3 中队</td><td><span class="tag g">在线</span></td><td class="mono">14:58:17</td><td class="num">74%</td><td><span class="tag a">信号弱</span></td><td class="mono">南岔河</td><td><div class="tb-actions"><a href="#">详情</a></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="flex between center mt12 xs dim">
+            <span>状态取自最近一次心跳，超过 3 分钟未上报判定离线</span>
+            <span>心跳周期 15 秒 · 自动刷新</span>
+          </div>
+        </div>
+
+        <div class="flex col gap12">
+          <div class="card">
+            <div class="card-head"><h3>链路质量</h3><div class="right"><span class="pill warn"><i class="dot"></i>卫星受限</span></div></div>
+            <div class="bar-row"><span class="n">公网专线</span><span class="bar"><i style="width:88%"></i></span><span class="v">88</span></div>
+            <div class="bar-row"><span class="n">370M 专网</span><span class="bar"><i style="width:76%"></i></span><span class="v">76</span></div>
+            <div class="bar-row"><span class="n">Mesh 自组网</span><span class="bar"><i style="width:64%"></i></span><span class="v">64</span></div>
+            <div class="bar-row"><span class="n">卫星链路</span><span class="bar"><i class="amber" style="width:32%"></i></span><span class="v">32</span></div>
+            <div class="bar-row" style="margin-bottom:0"><span class="n">北斗短报文</span><span class="bar"><i style="width:96%"></i></span><span class="v">96</span></div>
+            <div class="hair"></div>
+            <div class="xs dim">链路优选顺序：公网 至 370M 至 Mesh 至 卫星 至 北斗短报文；切换后须复述确认并报备频点。</div>
+          </div>
+
+          <div class="card fill">
+            <div class="card-head"><h3>Mesh 拓扑</h3><span class="cap">6 节点 · 2 跳</span></div>
+            <div class="mesh">
+              <svg viewBox="0 0 320 188">
+                <line x1="160" y1="34" x2="80" y2="86" stroke="#cbd6cd" stroke-width="1.2"/>
+                <line x1="160" y1="34" x2="240" y2="86" stroke="#cbd6cd" stroke-width="1.2"/>
+                <line x1="80" y1="86" x2="160" y2="140" stroke="#cbd6cd" stroke-width="1.2"/>
+                <line x1="240" y1="86" x2="160" y2="140" stroke="#cbd6cd" stroke-width="1.2"/>
+                <line x1="80" y1="86" x2="40" y2="150" stroke="#dfe3da" stroke-width="1" stroke-dasharray="3 3"/>
+                <line x1="240" y1="86" x2="282" y2="150" stroke="#dfe3da" stroke-width="1" stroke-dasharray="3 3"/>
+                <g font-size="9" fill="#3d4a45" text-anchor="middle" font-family="monospace">
+                  <circle cx="160" cy="34" r="13" fill="#12352c"/><text x="160" y="38" fill="#e9f1ec" font-family="-apple-system" font-size="8.5">指挥车</text>
+                  <circle cx="80" cy="86" r="11" fill="#fff" stroke="#14664f" stroke-width="1.4"/><text x="80" y="90" font-size="8.5">N03</text>
+                  <circle cx="240" cy="86" r="11" fill="#fff" stroke="#14664f" stroke-width="1.4"/><text x="240" y="90" font-size="8.5">N04</text>
+                  <circle cx="160" cy="140" r="11" fill="#fff" stroke="#14664f" stroke-width="1.4"/><text x="160" y="144" font-size="8.5">N06</text>
+                  <circle cx="40" cy="150" r="9" fill="#fff" stroke="#a4640a" stroke-width="1.4"/><text x="40" y="153" font-size="8">N05</text>
+                  <circle cx="282" cy="150" r="9" fill="#fff" stroke="#a4640a" stroke-width="1.4"/><text x="282" y="153" font-size="8">N07</text>
+                </g>
+                <text x="120" y="62" font-size="8" fill="#8b9a92">1 跳</text>
+                <text x="196" y="62" font-size="8" fill="#8b9a92">1 跳</text>
+                <text x="164" y="118" font-size="8" fill="#8b9a92">2 跳</text>
+              </svg>
+            </div>
+            <div class="flex between center xs dim"><span>N05 维护中 · N07 备用</span><span class="mono">时延 42ms</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 设备与链路</span><span>设备台账与实战版同源，教学端仅读取状态不写入</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .mesh{border:1px solid var(--line-2);border-radius:6px;background:#fbfcf9;padding:4px}
+  .mesh svg{width:100%;height:auto;display:block}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

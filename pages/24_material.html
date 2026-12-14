@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>讲义与材料生成 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="material" data-env="教学沙箱 · 独立部署" data-crumb="教学端 / 讲义与材料生成" data-user="李文博" data-post="授课教师" data-avatar="李">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>讲义与材料生成</h1>
+          <div class="sub">按演示步骤自动生成教师讲稿，同步产出学员讲义、教学案例清单与课件；讲稿与知识点编号绑定，教材章节变动时自动标记待更新段落。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">课件模板</a>
+          <a class="btn" href="#">案例清单</a>
+          <a class="btn pri" href="#">生成讲稿</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">已生成讲稿</div><div class="vl">5<small>章</small></div><div class="ft">覆盖 68 节 · 约 <b>9.6 万字</b></div></div>
+        <div class="stat ok"><div class="lb">学员讲义</div><div class="vl">60<small>份</small></div><div class="ft">按班级分发 · 带水印</div></div>
+        <div class="stat"><div class="lb">教学案例清单</div><div class="vl">24<small>个</small></div><div class="ft">防火 9 · 防汛 8 · 通用 7</div></div>
+        <div class="stat amber"><div class="lb">待更新段落</div><div class="vl">3<small>处</small></div><div class="ft">教材 V1.2 变更引起</div></div>
+      </div>
+
+      <div class="grid" style="grid-template-columns:246px minmax(0,1fr) 280px;gap:12px">
+        <div class="card">
+          <div class="card-head"><h3>生成范围</h3><span class="cap">按步骤</span></div>
+          <div class="ms-list">
+            <div class="ms on"><span class="mono">03</span><div><b>复述确认与闭环</b><span>1,840 字 · 已生成</span></div></div>
+            <div class="ms"><span class="mono">04</span><div><b>航迹回传判读</b><span>1,560 字 · 已生成</span></div></div>
+            <div class="ms"><span class="mono">05</span><div><b>情报置信度标注</b><span>2,120 字 · 已生成</span></div></div>
+            <div class="ms"><span class="mono">06</span><div><b>火线走向修正</b><span>960 字 · 待生成</span></div></div>
+            <div class="ms"><span class="mono">07</span><div><b>兵力前置建议</b><span>1,280 字 · 待生成</span></div></div>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim">全选后按统一风格重新生成，已生成段落可保留批注。</div>
+          <div class="flex gap8 mt12">
+            <a class="btn sm" href="#" style="flex:1;justify-content:center">全选</a>
+            <a class="btn sm" href="#" style="flex:1;justify-content:center">批量生成</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>讲稿正文 · 第 03 步</h3>
+            <span class="cap">绑定 K09-02 · 1,840 字</span>
+            <div class="right"><span class="tag a">含 3 处待更新</span></div>
+          </div>
+          <div class="doc">
+            <div class="doc-h">复述确认与闭环</div>
+            <div class="doc-p"><span class="doc-n">讲解目标</span>使学员掌握“下达、复述、回读、确认”四段闭环，理解未复述即执行为何属于重大差错。</div>
+            <div class="doc-p"><span class="doc-n">引入</span>先给一个反例：某次火场因受令方未复述时限，把“十四时四十分”听成“十四时十四分”，导致提前返航、西线断侦察 11 分钟。请学员判断错在哪一环。</div>
+            <div class="doc-p upd"><span class="doc-n">要点一</span>下达必须含任务、区域、时限、回报四项。教材 V1.2 将“限制条件”单列为第五项，例如夜间不得低于 30m 悬停、未报备不得跨区调机。</div>
+            <div class="doc-p"><span class="doc-n">要点二</span>复述不是重复，而是逐段回读并当场比对差异。差异只允许两类：漏项与错项，处置方式不同。</div>
+            <div class="doc-p"><span class="doc-n">要点三</span>回读由下达方完成，回读内容只讲关键项，不重复全部话术，避免占用频道。</div>
+            <div class="doc-p"><span class="doc-n">易错点</span>只复述不复核、未回读即执行、差异口头默认“知道了”。</div>
+            <div class="doc-p"><span class="doc-n">小结</span>闭环完成的标志是双方对四项要素表述一致，且差异项已更正并重新复述。</div>
+          </div>
+          <div class="flex between center mt12">
+            <div class="flex gap8"><a class="btn sm" href="#">插入批注</a><a class="btn sm" href="#">重写本段</a></div>
+            <span class="xs dim">段落字数统计按讲解语速 240 字/分估算</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>生成参数</h3></div>
+          <div class="kv">
+            <dt>讲解风格</dt><dd>案例引入 + 要点拆解</dd>
+            <dt>术语等级</dt><dd>严格按术语库 126 条</dd>
+            <dt>段落粒度</dt><dd>每要点 1 段 · 120–220 字</dd>
+            <dt>语速基准</dt><dd class="mono">240 字/分</dd>
+            <dt>教材版本</dt><dd class="mono">V1.2 · 12-10 更新</dd>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim mb8">导出</div>
+          <div class="exp"><span>教师讲稿</span><span class="mono">DOCX</span></div>
+          <div class="exp"><span>学员讲义</span><span class="mono">PDF · 水印</span></div>
+          <div class="exp"><span>案例清单</span><span class="mono">XLSX</span></div>
+          <div class="exp"><span>课件大纲</span><span class="mono">PPTX</span></div>
+          <a class="btn sm pri mt12" href="#" style="justify-content:center">导出全部</a>
+        </div>
+      </div>
+
+      <div class="grid g3 mt12">
+        <div class="card">
+          <div class="card-head"><h3>课件模板配置</h3><div class="right"><span class="tag line">3 套</span></div></div>
+          <div class="kv">
+            <dt>标准授课版</dt><dd>章节页 + 要点页 + 想定页 + 小结页</dd>
+            <dt>说课版</dt><dd>加设计意图与学情分析页</dd>
+            <dt>评审版</dt><dd>加考核点映射与达成度页</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>案例清单导出</h3><div class="right"><a class="more xs dim" href="06_case.html">案例库</a></div></div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>编号</th><th>案例</th><th>步骤</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">SEN-Z-T06</td><td class="strong">双机组协同与航线分配</td><td class="mono">5 步</td></tr>
+                <tr><td class="mono">SEN-Z-T07</td><td class="strong">TIDE 三段趋势推导</td><td class="mono">4 步</td></tr>
+                <tr><td class="mono">FLO-Z-T08</td><td class="strong">管涌群与决口封堵</td><td class="mono">5 步</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>版本与分发</h3></div>
+          <div class="list sm">
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">讲稿 V2.1 · 12-13 生成</div><div class="t2">李文博 · 5 章 · 已分发 60 份</div></div><div class="rt"><span class="tag g">当前</span></div></div>
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">讲稿 V2.0 · 12-06 生成</div><div class="t2">教材 V1.1 版本 · 已归档</div></div><div class="rt"><span class="tag n">归档</span></div></div>
+            <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">讲义分发记录</div><div class="t2">按班级分发 · 带姓名学号水印</div></div><div class="rt"><a href="#" style="color:var(--brand)">查看</a></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 讲义与材料生成</span><span>讲稿与知识点编号绑定，教材变更自动标记待更新段落</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .ms-list{display:flex;flex-direction:column;gap:4px}
+  .ms{display:flex;gap:9px;padding:6px 8px;border-radius:4px;font-size:11.5px;cursor:pointer}
+  .ms:hover{background:#f7f8f4}
+  .ms.on{background:var(--brand-soft);box-shadow:inset 0 0 0 1px #dbe7dd}
+  .ms .mono{font-size:9.5px;color:var(--ink-4);padding-top:1px}
+  .ms b{display:block;font-weight:600}
+  .ms.on b{color:var(--brand-2)}
+  .ms span{display:block;font-size:10px;color:var(--ink-4);margin-top:1px}
+  .doc{font-size:11.5px;color:var(--ink-2);line-height:1.8}
+  .doc-h{font-size:13px;font-weight:600;color:var(--ink);padding-bottom:6px;margin-bottom:6px;border-bottom:1px solid var(--line-2)}
+  .doc-p{margin-bottom:7px;text-align:justify}
+  .doc-n{display:inline-block;min-width:52px;color:var(--brand);font-weight:600;font-size:10.5px;margin-right:6px}
+  .doc-p.upd{background:#fdf8f2;box-shadow:inset 2px 0 0 #e0b98a;padding:5px 7px 5px 6px;border-radius:3px}
+  .doc-p.upd .doc-n{color:var(--amber)}
+  .exp{display:flex;justify-content:space-between;align-items:center;padding:5px 0;font-size:11.5px;color:var(--ink-2);border-bottom:1px dashed var(--line-2)}
+  .exp .mono{font-size:9.5px;color:var(--ink-4)}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

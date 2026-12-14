@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>分析与画像 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="analytics" data-env="教学沙箱 · 独立部署" data-crumb="数据与保障 / 分析与画像" data-user="周立群" data-post="教研管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>分析与画像</h1>
+          <div class="sub">教学与考核数据贯通分析：通过率趋势、能力五维画像、知识点掌握度与考点对比。个人画像只呈现能力维度，不展示原始答案与判分字段。</div>
+        </div>
+        <div class="head-actions">
+          <span class="seg"><button>近 30 天</button><button class="on">本学期</button><button>全年</button></span>
+          <a class="btn" href="#">导出报表</a>
+          <a class="btn" href="30_review.html">讲评错题</a>
+          <a class="btn" href="31_cert.html">成绩证书</a>
+        </div>
+      </div>
+
+      <div class="grid g5 mb12">
+        <div class="stat brand"><div class="lb">参考人次</div><div class="vl">312</div><div class="ft"><b>3</b> 个等级 · 含补考 26</div></div>
+        <div class="stat ok"><div class="lb">综合通过率</div><div class="vl">78.6<small>%</small></div><div class="ft"><span class="trend-up">较上期 +4.2</span></div></div>
+        <div class="stat water"><div class="lb">平均分</div><div class="vl">76.4</div><div class="ft">中级 <b>74.8</b> · 高级 69.2</div></div>
+        <div class="stat amber"><div class="lb">否决命中</div><div class="vl">6<small>人次</small></div><div class="ft">违规指令 4 · 伪造数据 2</div></div>
+        <div class="stat"><div class="lb">薄弱知识点</div><div class="vl">9<small>项</small></div><div class="ft">掌握度低于 <b>65%</b></div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>通过率与参考人次趋势</h3>
+            <span class="cap">按考试周统计</span>
+            <div class="right"><span class="tag line">初级</span><span class="tag line">中级</span><span class="tag line">高级</span></div>
+          </div>
+          <div data-chart="line" data-h="150" data-max="100"
+               data-labels="W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12"
+               data-series='[{"name":"初级","color":"#14664f","fill":true,"values":[72,74,76,79,80,82,83,85,86,87,88,88]},{"name":"中级","color":"#1d5f9e","values":[58,60,63,64,66,68,70,72,73,75,76,76]},{"name":"高级","color":"#a4640a","values":[38,40,42,44,45,46,48,50,51,52,54,54]}]'></div>
+          <div class="legend">
+            <span><i style="background:#14664f"></i>初级通过率</span>
+            <span><i style="background:#1d5f9e"></i>中级通过率</span>
+            <span><i style="background:#a4640a"></i>高级通过率</span>
+            <span class="dim">共 12 周 · 312 人次</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>等级分布</h3><span class="cap">在训 128 人</span></div>
+          <div class="flex gap16 center">
+            <div style="flex:0 0 150px" data-chart="donut" data-parts="46,58,24" data-colors="#14664f,#1d5f9e,#a4640a" data-center="128" data-sub="在训学员"></div>
+            <div class="fill sm">
+              <div class="bar-row"><span class="n">初级在训</span><span class="bar"><i style="width:36%"></i></span><span class="v">46</span></div>
+              <div class="bar-row"><span class="n">中级在训</span><span class="bar"><i class="water" style="width:45%"></i></span><span class="v">58</span></div>
+              <div class="bar-row" style="margin-bottom:0"><span class="n">高级在训</span><span class="bar"><i class="amber" style="width:19%"></i></span><span class="v">24</span></div>
+              <div class="xs dim mt8">按已取得的最高等级统计</div>
+            </div>
+          </div>
+          <div class="hair"></div>
+          <div class="flex between center">
+            <div><div class="xs dim">本期新增达标</div><div style="font-size:17px;font-weight:600">64 <span class="xs dim" style="font-weight:400">人</span></div></div>
+            <div><div class="xs dim">待补考</div><div style="font-size:17px;font-weight:600">18 <span class="xs dim" style="font-weight:400">人</span></div></div>
+            <div><div class="xs dim">平均学时</div><div style="font-size:17px;font-weight:600">26.4 <span class="xs dim" style="font-weight:400">h</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>知识点掌握度</h3><span class="cap">低于 75% 优先讲评</span></div>
+          <div class="bar-row"><span class="n">撤离与前置同步</span><span class="bar"><i class="fire" style="width:58%"></i></span><span class="v">58%</span></div>
+          <div class="bar-row"><span class="n">频点切换报备</span><span class="bar"><i class="fire" style="width:61%"></i></span><span class="v">61%</span></div>
+          <div class="bar-row"><span class="n">矛盾信息复核</span><span class="bar"><i class="amber" style="width:64%"></i></span><span class="v">64%</span></div>
+          <div class="bar-row"><span class="n">文书七要素</span><span class="bar"><i class="amber" style="width:68%"></i></span><span class="v">68%</span></div>
+          <div class="bar-row" style="margin-bottom:0"><span class="n">复述确认闭环</span><span class="bar"><i style="width:91%"></i></span><span class="v">91%</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>能力五维 · 分等级</h3><div class="right"><span class="tag line">雷达对比</span></div></div>
+          <div class="flex gap8 center" style="justify-content:center">
+            <div data-chart="radar" data-labels="研判,规划,指令,决断,协同" data-values="82,74,88,70,78" data-compare="62,58,70,54,60" data-size="156" style="max-width:156px"></div>
+          </div>
+          <div class="legend" style="justify-content:center"><span><i style="background:#14664f"></i>中级</span><span><i style="background:#a9b4ac"></i>初级</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>考点对比</h3><span class="cap">近 30 天</span></div>
+          <table class="tb">
+            <thead><tr><th>考点</th><th class="num">人次</th><th class="num">通过率</th><th class="num">均分</th></tr></thead>
+            <tbody>
+              <tr><td class="strong">沈阳考点</td><td class="num">136</td><td class="num">82.4%</td><td class="num">78.2</td></tr>
+              <tr><td class="strong">铁岭考点</td><td class="num">98</td><td class="num">76.5%</td><td class="num">75.1</td></tr>
+              <tr><td class="strong">线上考点</td><td class="num">78</td><td class="num">71.8%</td><td class="num">73.6</td></tr>
+            </tbody>
+          </table>
+          <div class="hair"></div>
+          <div class="flex between center xs dim"><span>线上考点设备故障 2 次</span><a href="15_device.html" style="color:var(--brand)">查看设备</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>分析结论与改进建议</h3><span class="cap">由掌握度、五维与考点差自动生成，供教员复核</span><div class="right"><a class="more xs dim" href="12_score.html">进入评分台</a></div></div>
+        <div class="grid g3" style="gap:16px">
+          <div class="adv"><div class="adv-h">学员侧</div><div class="xs">撤离与前置同步 58%、频点切换报备 61% 为共性弱项，建议在 CR-05 想定中增加双机组换频与撤离前置的重复演练，并纳入下轮跟练必做步骤。</div></div>
+          <div class="adv"><div class="adv-h">教学侧</div><div class="xs">复述确认闭环 91%、能力五维中"指令"维度 88 分，说明口令规范已固化；"决断"维度 70 分偏低，需在 TIDE 趋势推导环节补充歧义信息下的取舍示范。</div></div>
+          <div class="adv"><div class="adv-h">排考侧</div><div class="xs">线上考点通过率 71.8%、故障 2 次，低于沈阳考点 10.6 个百分点；建议下期线上考点限额 40 人并前置设备自检，故障场次按补考同卷安排。</div></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 分析与画像</span><span>数据来自教学库与考试库汇总，个人画像不含判分字段</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>/* compact */
+  .card{padding:11px 14px}
+  .tb td{padding:4px 10px}
+  .tb th{padding:5px 10px}
+  .bar-row{margin-bottom:5px}
+  .card-head{margin-bottom:8px}
+  .foot{padding-top:4px}
+</style>
+<script src="../assets/app.js"></script>
+<style>
+  .adv{font-size:11px;color:var(--ink-2);line-height:1.5;padding-left:10px;border-left:2px solid #dfe6dc}
+  .adv-h{font-size:12px;font-weight:600;color:var(--ink);margin-bottom:4px}
+</style>
+</body>
+</html>
+

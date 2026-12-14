@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>情报研判与态势 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="intel" data-env="考试沙箱 · 隔离部署" data-crumb="考核端 / 情报研判与态势" data-user="王海涛" data-post="考生 · 中级" data-avatar="王">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>情报研判与态势判断</h1>
+          <div class="sub">对多源情报逐条标注置信度，识别相互矛盾的信息，按 OBSERVE 七步法完成研判并提交结论；CUI 认知负载偏高时系统给出提示，不代做判断。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">情报来源说明</a>
+          <a class="btn" href="#">暂存草稿</a>
+          <a class="btn pri" href="#">提交研判结论</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">情报条目</div><div class="vl">8<small>条</small></div><div class="ft">已标注 <b>6</b> · 待标注 2</div></div>
+        <div class="stat amber"><div class="lb">矛盾信息</div><div class="vl">2<small>组</small></div><div class="ft">已识别 1 组</div></div>
+        <div class="stat"><div class="lb">OBSERVE 进度</div><div class="vl">4<small>/ 7 步</small></div><div class="ft">当前：决策</div></div>
+        <div class="stat ok"><div class="lb">剩余时限</div><div class="vl">11<small>分 20 秒</small></div><div class="ft">研判提交截止 15:10</div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>多源情报与置信度标注</h3>
+            <span class="cap">逐条选择 A / B / C 级，须写明判据</span>
+            <div class="right"><span class="tag line">来源已脱敏</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>时间</th><th>来源</th><th>情报内容</th><th>标注</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">14:12</td><td>护林员（口头）</td><td>东线见到明火，火头高约 3 米</td><td><span class="tag a">B 级</span></td></tr>
+                <tr><td class="mono">14:18</td><td>1 号机（双光）</td><td>东线 2 处烟点，无明显明火；西线有持续热源</td><td><span class="tag g">A 级</span></td></tr>
+                <tr><td class="mono">14:22</td><td>气象站</td><td>西北风 4 级，阵风 5 级，湿度 28%</td><td><span class="tag g">A 级</span></td></tr>
+                <tr><td class="mono">14:26</td><td>村委（电话）</td><td>西北侧村屯已自行撤离约 40 人</td><td><span class="tag a">B 级</span></td></tr>
+                <tr style="background:#fdf8f2"><td class="mono">14:31</td><td>2 号机（正射）</td><td>西线过火面约 12 公顷，火线向西北推进</td><td><span class="tag n">待标注</span></td></tr>
+                <tr style="background:#fdf8f2"><td class="mono">14:33</td><td>地面 1 队</td><td>西线烟大，无法接近，请求无人机指引</td><td><span class="tag n">待标注</span></td></tr>
+                <tr><td class="mono">14:36</td><td>1 号机（红外）</td><td>西线热源强度上升，判定为二次火头</td><td><span class="tag g">A 级</span></td></tr>
+                <tr><td class="mono">14:38</td><td>护林员（口头）</td><td>东线火已小，可撤一部分人</td><td><span class="tag r">C 级</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="notice warn mt12" style="font-size:10.5px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 4 21 19.5H3L12 4Z" stroke-width="1.3"/><path d="M12 9.5v4M12 16.4v.1" stroke-width="1.4"/></svg>
+            <span>矛盾组：14:12 护林员“东线明火”与 14:18 无人机“东线无明火”冲突。已识别，须在结论中说明取舍依据。</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>研判结论（草稿）</h3><span class="cap">四项必填</span></div>
+          <div class="fld">
+            <div class="fld-row"><span class="fld-k">主要威胁</span><span class="fld-v">西线二次火头向西北村屯推进，速度约 1.2 km/h</span></div>
+            <div class="fld-row"><span class="fld-k">依据</span><span class="fld-v">2 号机正射 + 1 号机红外 + 气象站风场，三项 A 级交叉验证</span></div>
+            <div class="fld-row"><span class="fld-k">取舍说明</span><span class="fld-v">采信无人机回传，不采信“东线明火”口头情报（C 级，与 A 级冲突）</span></div>
+            <div class="fld-row"><span class="fld-k">建议行动</span><span class="fld-v">1 号机转西线指引，地面 1 队前置至西北侧 031 乡道</span></div>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim mb8">OBSERVE 留痕</div>
+          <div class="ob-mini">
+            <span class="done">观察</span><span class="done">判断</span><span class="done">研判</span><span class="cur">决策</span><span>下达</span><span>验证</span><span>评估</span>
+          </div>
+          <div class="cui-box">
+            <div class="flex between center"><span class="xs dim">CUI 认知负载</span><span class="tag a">偏高 76</span></div>
+            <div class="cui-bar"><i style="width:76%"></i></div>
+            <div class="xs dim" style="margin-top:5px">同时处理 8 条情报、2 组矛盾与 1 个时限倒计时，建议先完成置信度标注再决策。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>情报来源可信度基线</h3></div>
+          <div class="kv">
+            <dt>机载传感器</dt><dd>可交叉验证 · 默认起始 A 级</dd>
+            <dt>固定站点</dt><dd>气象、水文 · 默认起始 A 级</dd>
+            <dt>人员口头</dt><dd>默认起始 B 级，须交叉验证</dd>
+            <dt>转述与传闻</dt><dd>默认起始 C 级，不建议直接采用</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>TIDE 趋势推导</h3><div class="right"><span class="tag line">已填 2/4</span></div></div>
+          <div class="kv">
+            <dt>T 趋势</dt><dd>西线火线向西北，1.2 km/h</dd>
+            <dt>I 影响</dt><dd>2 个村屯、1 条输电线路</dd>
+            <dt>D 决断</dt><dd class="dim">待填写</dd>
+            <dt>E 评估</dt><dd class="dim">待填写</dd>
+          </div>
+          <div class="notice info mt12" style="font-size:10.5px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="8.6" stroke-width="1.3"/><path d="M12 11v5M12 8v.1" stroke-width="1.4"/></svg>
+            <span>趋势推导缺项将按“结论无支撑”扣分。</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>提交前自检</h3><div class="right"><span class="tag a">2 项未完成</span></div></div>
+          <div class="list sm">
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">8 条情报全部标注置信度</div><div class="t2">已完成 6 条</div></div><div class="rt"><span class="tag r">未完成</span></div></div>
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">矛盾信息取舍说明</div><div class="t2">已在结论中写明</div></div><div class="rt"><span class="tag g">完成</span></div></div>
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">TIDE 四项填齐</div><div class="t2">缺 D、E 两项</div></div><div class="rt"><span class="tag r">未完成</span></div></div>
+            <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">结论四项必填</div><div class="t2">威胁、依据、取舍、行动齐备</div></div><div class="rt"><span class="tag g">完成</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 情报研判与态势</span><span>提交即锁定，研判过程全程留痕可回放</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .fld{display:flex;flex-direction:column}
+  .fld-row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px dashed var(--line-2);font-size:11.5px}
+  .fld-row:last-child{border-bottom:0}
+  .fld-k{color:var(--ink-4);font-size:10.5px}
+  .fld-v{color:var(--ink-2);line-height:1.6}
+  .ob-mini{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-bottom:10px}
+  .ob-mini span{text-align:center;font-size:9.5px;padding:4px 0;border-radius:3px;background:#f1f2ee;color:var(--ink-4)}
+  .ob-mini .done{background:var(--brand-soft);color:var(--brand-2)}
+  .ob-mini .cur{background:#fdf0ea;color:var(--fire);font-weight:600}
+  .cui-box{padding:8px 10px;background:#fbf8f2;border-radius:4px}
+  .cui-bar{height:5px;background:#eee8dc;border-radius:3px;overflow:hidden;margin-top:5px}
+  .cui-bar i{display:block;height:100%;background:linear-gradient(90deg,#14664f,#a4640a 65%,#c2410c)}
+</style>
+<style>/* compact */
+  .card{padding:11px 14px}
+  .tb td{padding:4px 10px}
+  .tb th{padding:5px 10px}
+  .bar-row{margin-bottom:5px}
+  .card-head{margin-bottom:8px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

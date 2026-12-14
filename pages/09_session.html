@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>考试场次 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="session" data-env="考试沙箱 · 独立部署" data-crumb="考核端 / 考试场次" data-user="周立群" data-post="考务管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>考试场次</h1>
+          <div class="sub">场次创建后绑定试卷与考生名单，一人一卷；开考前完成身份核验与设备自检，考试期间由考官实时监控，考后进入评分与归档。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">批量导入名单</a>
+          <a class="btn" href="#">发布公告</a>
+          <a class="btn" href="25_engine.html">推演引擎</a>
+          <a class="btn pri" href="#">新建场次</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">今日场次</div><div class="vl">3</div><div class="ft"><b>1</b> 场进行中 · 2 场待开始</div></div>
+        <div class="stat water"><div class="lb">在考考生</div><div class="vl">86</div><div class="ft">3 个考点 · 4 个考场</div></div>
+        <div class="stat amber"><div class="lb">待评分答卷</div><div class="vl">42</div><div class="ft">主观题 <b>18</b> 份 · 申诉 2</div></div>
+        <div class="stat ok"><div class="lb">本月归档</div><div class="vl">128</div><div class="ft">达标 <b>96</b> · 不达标 32</div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>场次清单</h3>
+          <div class="right">
+            <span class="seg"><button class="on">全部</button><button>进行中</button><button>待开始</button><button>已归档</button></span>
+          </div>
+        </div>
+        <div class="flex between center mb12">
+          <div class="chips">
+            <span class="chip on">全部考点</span><span class="chip">沈阳考点</span><span class="chip">铁岭考点</span><span class="chip">线上考点</span>
+          </div>
+          <span class="xs dim">按开考时间排序 · 统一考试时钟</span>
+        </div>
+        <div class="table-wrap">
+          <table class="tb">
+            <thead><tr><th>场次编号</th><th>试卷 / 科目</th><th>等级</th><th>考点 / 考场</th><th>开考时间</th><th class="num">考生</th><th>进度</th><th>状态</th><th style="width:88px"></th></tr></thead>
+            <tbody>
+              <tr class="sel">
+                <td class="mono">EX-20261214-01</td>
+                <td class="strong">森林草原防火专项 · 中级实操卷（A 卷）</td>
+                <td><span class="lvl z">中级</span></td>
+                <td>沈阳考点 · 第 1 考场</td>
+                <td class="mono">12-14 14:30</td>
+                <td class="num">32</td>
+                <td><div class="flex center gap6"><span class="bar" style="width:64px"><i style="width:84%"></i></span><span class="xs dim mono">27/32</span></div></td>
+                <td><span class="tag g">进行中</span></td>
+                <td><div class="tb-actions"><a href="10_monitor.html">监控</a></div></td>
+              </tr>
+              <tr>
+                <td class="mono">EX-20261214-02</td>
+                <td class="strong">森林草原防火专项 · 中级实操卷（B 卷）</td>
+                <td><span class="lvl z">中级</span></td>
+                <td>铁岭考点 · 第 2 考场</td>
+                <td class="mono">12-14 14:30</td>
+                <td class="num">26</td>
+                <td><div class="flex center gap6"><span class="bar" style="width:64px"><i style="width:88%"></i></span><span class="xs dim mono">23/26</span></div></td>
+                <td><span class="tag g">进行中</span></td>
+                <td><div class="tb-actions"><a href="10_monitor.html">监控</a></div></td>
+              </tr>
+              <tr>
+                <td class="mono">EX-20261214-03</td>
+                <td class="strong">初级理论机考卷（通用）</td>
+                <td><span class="lvl j">初级</span></td>
+                <td>线上考点 · 云考场</td>
+                <td class="mono">12-14 15:00</td>
+                <td class="num">28</td>
+                <td><div class="flex center gap6"><span class="bar" style="width:64px"><i style="width:0%"></i></span><span class="xs dim mono">0/28</span></div></td>
+                <td><span class="tag a">待开始</span></td>
+                <td><div class="tb-actions"><a href="#">名单</a></div></td>
+              </tr>
+              <tr>
+                <td class="mono">EX-20261213-02</td>
+                <td class="strong">防汛与地质灾害 · 中级推演卷</td>
+                <td><span class="lvl z">中级</span></td>
+                <td>沈阳考点 · 第 3 考场</td>
+                <td class="mono">12-13 09:00</td>
+                <td class="num">30</td>
+                <td><div class="flex center gap6"><span class="bar" style="width:64px"><i style="width:100%"></i></span><span class="xs dim mono">30/30</span></div></td>
+                <td><span class="tag b">评分中</span></td>
+                <td><div class="tb-actions"><a href="12_score.html">评分</a></div></td>
+              </tr>
+              <tr>
+                <td class="mono">EX-20261212-01</td>
+                <td class="strong">特大地震“三断”条件 · 高级实操卷</td>
+                <td><span class="lvl g">高级</span></td>
+                <td>铁岭考点 · 第 1 考场</td>
+                <td class="mono">12-12 09:30</td>
+                <td class="num">18</td>
+                <td><div class="flex center gap6"><span class="bar" style="width:64px"><i style="width:100%"></i></span><span class="xs dim mono">18/18</span></div></td>
+                <td><span class="tag n">已归档</span></td>
+                <td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td>
+              </tr>
+              <tr>
+                <td class="mono">EX-20261210-03</td>
+                <td class="strong">标准指挥术语与复述确认（补考）</td>
+                <td><span class="lvl j">初级</span></td>
+                <td>线上考点 · 云考场</td>
+                <td class="mono">12-10 15:00</td>
+                <td class="num">12</td>
+                <td><div class="flex center gap6"><span class="bar" style="width:64px"><i style="width:100%"></i></span><span class="xs dim mono">12/12</span></div></td>
+                <td><span class="tag n">已归档</span></td>
+                <td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid g-7-5 mt12">
+        <div class="card">
+          <div class="card-head"><h3>场次 EX-20261214-01 · 关键时间</h3><div class="right"><span class="tag line">统一考试时钟</span></div></div>
+          <div class="tl-h">
+            <div class="tl-h-item done"><span class="tt">14:00</span><span class="nm">候考与核验</span><span class="ds">32 人全部通过</span></div>
+            <div class="tl-h-item done"><span class="tt">14:30</span><span class="nm">开考</span><span class="ds">统一放卷 · 锁屏</span></div>
+            <div class="tl-h-item done"><span class="tt">14:45</span><span class="nm">第一幕释放</span><span class="ds">接警与首批起飞</span></div>
+            <div class="tl-h-item now"><span class="tt">14:58</span><span class="nm">当前</span><span class="ds">第三幕 · 剩余 92 分钟</span></div>
+            <div class="tl-h-item"><span class="tt">16:30</span><span class="nm">自动交卷</span><span class="ds">到时锁定</span></div>
+            <div class="tl-h-item"><span class="tt">17:00</span><span class="nm">评分开始</span><span class="ds">双评分组</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>考场公告</h3><div class="right"><a class="more xs dim" href="#">历史</a></div></div>
+          <div class="list sm">
+            <div class="list-item" style="padding:7px 0"><div class="bd"><div class="t1">第 2 考场 3 号机位网络抖动已恢复</div><div class="t2">14:52 · 系统自动续考，计时未重置</div></div><div class="rt">系统</div></div>
+            <div class="list-item" style="padding:7px 0"><div class="bd"><div class="t1">第 1 考场 2 名考生身份复核通过</div><div class="t2">14:41 · 考官 周立群（人工核验）</div></div><div class="rt">考务</div></div>
+            <div class="list-item" style="padding:7px 0;border-bottom:0"><div class="bd"><div class="t1">补考报名截止 12-18，逾期转入下期</div><div class="t2">12-14 09:00 · 考务组</div></div><div class="rt">公告</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 考试场次</span><span>场次绑定试卷与名单，一人一卷，多考点并发</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .tl-h{display:grid;grid-template-columns:repeat(6,1fr);position:relative}
+  .tl-h::before{content:"";position:absolute;left:0;right:0;top:17px;height:1px;background:var(--line)}
+  .tl-h-item{padding-right:10px;position:relative}
+  .tl-h-item .tt{font-family:var(--mono);font-size:10px;color:var(--ink-4)}
+  .tl-h-item .nm{display:block;font-size:11.5px;color:var(--ink);margin-top:14px;font-weight:500}
+  .tl-h-item .ds{display:block;font-size:10px;color:var(--ink-4);margin-top:2px}
+  .tl-h-item::after{content:"";position:absolute;left:0;top:13px;width:9px;height:9px;border-radius:50%;background:#fff;border:1.6px solid #c3ccc4}
+  .tl-h-item.done::after{border-color:var(--brand);background:var(--brand)}
+  .tl-h-item.now::after{border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(20,102,79,.15)}
+  .tl-h-item.now .nm{color:var(--brand-2);font-weight:600}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>教学态势推演与事件注入 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="sim" data-env="教学沙箱 · 独立部署" data-crumb="教学端 / 态势推演与注入" data-user="李文博" data-post="授课教师" data-avatar="李">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>教学态势推演与事件注入</h1>
+          <div class="sub">教师按演示步骤注入事件，注入动作自动写入教学时间轴；支持事件模板库、态势快照保存与恢复、演示速度调节与分步回退。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">保存快照</a>
+          <a class="btn" href="#">回退一步</a>
+          <a class="btn pri" href="04_teach.html">同步到演示台</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">演示进度</div><div class="vl">3<small>/ 5 步</small></div><div class="ft">已耗时 <b>18:40</b></div></div>
+        <div class="stat amber"><div class="lb">已注入事件</div><div class="vl">3<small>个</small></div><div class="ft">全部写入时间轴</div></div>
+        <div class="stat"><div class="lb">事件模板</div><div class="vl">24<small>套</small></div><div class="ft">防火 9 · 防汛 8 · 通用 7</div></div>
+        <div class="stat ok"><div class="lb">态势快照</div><div class="vl">2<small>个</small></div><div class="ft">最近 14:36:12</div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>演示态势</h3>
+            <span class="cap">SEN-Z-T06 · 双机组协同 · 松岭镇</span>
+            <div class="right"><span class="tag a">演示中</span><span class="tag line">学员端 60</span></div>
+          </div>
+          <div class="map-shell map-fixed" data-map style="height:180px">
+            <div class="map-tag">教学案例图层 · 1:2000</div>
+            <div class="map-tools">
+              <span class="map-tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 5v14M5 12h14" stroke-width="1.4"/></svg></span>
+              <span class="map-tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14" stroke-width="1.4"/></svg></span>
+              <span class="map-tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="m12 3 8 4.4-8 4.4-8-4.4L12 3Z" stroke-width="1.3"/><path d="m4 12.4 8 4.4 8-4.4" stroke-width="1.3"/></svg></span>
+            </div>
+            <div class="map-legend">
+              <span><i style="background:#c2410c"></i>火点</span>
+              <span><i style="background:#1d5f9e"></i>无人机航迹</span>
+              <span><i style="background:#12352c"></i>地面队伍</span>
+              <span><i style="background:#14664f"></i>撤离路线</span>
+            </div>
+          </div>
+          <div class="flex between center mt12">
+            <div class="flex gap8 center">
+              <span class="xs dim">演示速度</span>
+              <div class="seg"><button>0.5×</button><button class="on">1×</button><button>2×</button></div>
+              <a class="btn sm" href="#">暂停</a>
+            </div>
+            <div class="flex gap8 center">
+              <span class="xs dim">随机扰动</span>
+              <span class="tag a">已开启 · 种子 20261214</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>事件注入</h3><span class="cap">按步骤注入</span><div class="right"><a class="more xs dim" href="#">模板库</a></div></div>
+          <div class="ev-list">
+            <div class="ev on">
+              <div class="ev-h"><span class="mono">INJ-01</span><b>风向突变</b><span class="tag a">第 2 步</span></div>
+              <div class="xs dim">西北风 4 级转 6 级，火线由侧翼转向上坡。用于讲解火线走向修正。</div>
+            </div>
+            <div class="ev on">
+              <div class="ev-h"><span class="mono">INJ-02</span><b>通信中断</b><span class="tag a">第 3 步</span></div>
+              <div class="xs dim">主频段受扰 90 秒，触发备频切换与断链处置。</div>
+            </div>
+            <div class="ev on">
+              <div class="ev-h"><span class="mono">INJ-03</span><b>情报矛盾</b><span class="tag a">第 3 步</span></div>
+              <div class="xs dim">护林员报东线明火，无人机回传显示西线烟点，用于 CPC 置信度标注。</div>
+            </div>
+            <div class="ev">
+              <div class="ev-h"><span class="mono">INJ-04</span><b>电量告警</b><span class="tag n">未注入</span></div>
+              <div class="xs dim">1 号机剩余 20%，返航与换机决策窗口 4 分钟。</div>
+            </div>
+          </div>
+          <div class="flex gap8 mt12">
+            <a class="btn sm pri" href="#" style="flex:1;justify-content:center">注入选中事件</a>
+            <a class="btn sm" href="#" style="flex:1;justify-content:center">新建自定义</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>教学时间轴</h3>
+          <span class="cap">演示动作与注入事件按时间顺序留痕，可用于课后复盘讲解</span>
+          <div class="right"><span class="tag line">3 次注入 · 2 个快照</span></div>
+        </div>
+        <div class="tl">
+          <div class="tl-row">
+            <span class="tl-t mono">14:22:06</span>
+            <span class="tl-d"></span>
+            <div class="tl-b"><b>演示开始 · 第 1 步 火场态势判读</b><span class="xs dim">60 端同步进入，讲解面板切换至 K06-01</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-t mono">14:28:41</span>
+            <span class="tl-d inj"></span>
+            <div class="tl-b"><b>注入 INJ-01 风向突变</b><span class="xs dim">西北风 4 级转 6 级 · 火线转向上坡 · 已写入时间轴</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-t mono">14:33:12</span>
+            <span class="tl-d snap"></span>
+            <div class="tl-b"><b>保存快照 SNAP-01</b><span class="xs dim">第 2 步末 · 可直接恢复到该状态重讲</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-t mono">14:36:12</span>
+            <span class="tl-d inj"></span>
+            <div class="tl-b"><b>注入 INJ-02 通信中断</b><span class="xs dim">主频段受扰 90 秒 · 触发备频切换讲解</span></div>
+          </div>
+          <div class="tl-row">
+            <span class="tl-t mono">14:38:55</span>
+            <span class="tl-d inj"></span>
+            <div class="tl-b"><b>注入 INJ-03 情报矛盾</b><span class="xs dim">东线明火与西线烟点冲突 · 用于 CPC 判据示范</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 态势推演与注入</span><span>注入即留痕，快照可恢复，回退不改变已记录时间轴</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .ev-list{display:flex;flex-direction:column;gap:6px}
+  .ev{padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:#fbfcfa}
+  .ev.on{background:#f5f9f5;border-color:#d8e5da}
+  .ev-h{display:flex;align-items:center;gap:7px;font-size:11.5px}
+  .ev-h .mono{font-size:9px;color:var(--ink-4)}
+  .ev-h b{font-weight:600;flex:1}
+  .tl{display:flex;flex-direction:column}
+  .tl-row{display:grid;grid-template-columns:58px 12px minmax(0,1fr);gap:10px;align-items:start;padding:5px 0}
+  .tl-t{font-size:10px;color:var(--ink-4);padding-top:1px}
+  .tl-d{width:8px;height:8px;border-radius:50%;background:#fff;border:1.6px solid #c3ccc4;margin:4px 0 0 2px;position:relative}
+  .tl-d::after{content:"";position:absolute;left:2px;top:8px;width:1px;height:26px;background:var(--line-2)}
+  .tl-row:last-child .tl-d::after{display:none}
+  .tl-d.inj{border-color:#c2410c;background:#fdf0ea}
+  .tl-d.snap{border-color:#1d5f9e;background:#eef4fa}
+  .tl-b b{display:block;font-size:11.5px;font-weight:600}
+  .tl-b .xs{display:block;margin-top:1px}
+</style>
+<style>/* compact */
+  .card{padding:11px 14px}
+  .tb td{padding:4px 10px}
+  .tb th{padding:5px 10px}
+  .bar-row{margin-bottom:5px}
+  .card-head{margin-bottom:8px}
+  .foot{padding-top:7px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

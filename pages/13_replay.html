@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复盘与档案 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="replay" data-env="考试沙箱 · 独立部署" data-crumb="考核端 / 复盘与档案" data-user="赵建国" data-post="主考官" data-avatar="赵">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>复盘与档案</h1>
+          <div class="sub">按考试时间轴回放全过程，操作留痕与态势变化同屏比对，支持步骤级差异定位、错题归因与讲评材料自动生成；档案含答卷哈希与佐证包，归档后不可修改。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">导出佐证包</a>
+          <a class="btn" href="#">生成讲评材料</a>
+          <a class="btn" href="28_evidence.html">证据链</a>
+          <a class="btn" href="30_review.html">讲评错题</a>
+          <a class="btn pri" href="#">发起申诉复核</a>
+        </div>
+      </div>
+
+      <div class="card mb12" style="padding:10px 15px">
+        <div class="flex between center wrap gap12">
+          <div class="flex gap12 center">
+            <span class="avatar" style="background:#eef4ef;color:var(--brand-2);border-color:#cfe0d7;width:34px;height:34px;flex:0 0 34px;font-size:12px">王</span>
+            <div>
+              <div style="font-size:14px;font-weight:600">王海涛 <span class="lvl z" style="margin-left:6px">中级</span></div>
+              <div class="xs dim mt4">准考证 LN-2026-0342 · 场次 EX-20261214-01 · 沈阳考点第 1 考场</div>
+            </div>
+          </div>
+          <div class="flex gap16 center">
+            <div><div class="xs dim">客观判</div><div class="sm mono">42.0</div></div>
+            <div><div class="xs dim">主观判</div><div class="sm mono">44.5</div></div>
+            <div><div class="xs dim">总分</div><div style="font-size:19px;font-weight:600">86.5</div></div>
+            <span class="tag g" style="height:22px">达标</span>
+            <span class="tag line">档案号 DA-20261214-0327</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) 344px">
+
+        <div class="flex col gap12">
+          <div class="card">
+            <div class="card-head">
+              <h3>全过程回放</h3>
+              <span class="cap">考试时长 55:32 · 操作 87 条 · 注入 1 次</span>
+              <div class="right"><span class="tag line">1.0x</span><span class="tag line">14:52:16</span></div>
+            </div>
+            <div class="map-shell map-fixed" data-map style="height:196px">
+              <div class="map-tag">回放快照 · T+21:16</div>
+              <div class="map-legend">
+                <span><i style="background:#c2410c"></i>火点</span>
+                <span><i style="background:#1d5f9e"></i>当时机组位置</span>
+                <span><i style="background:#14664f"></i>考生标绘撤离路线</span>
+              </div>
+            </div>
+            <div class="flex between center mt12 gap12">
+              <div class="flex gap6">
+                <a class="btn sm" href="#">上一节点</a>
+                <a class="btn sm pri" href="#">播放</a>
+                <a class="btn sm" href="#">下一节点</a>
+              </div>
+              <div class="fill">
+                <div class="seek"><i style="width:38%"></i><span class="mk" style="left:14%"></span><span class="mk fire" style="left:38%"></span><span class="mk" style="left:64%"></span><span class="mk" style="left:88%"></span></div>
+                <div class="flex between xs dim mt4"><span>14:30 开考</span><span>14:52 风向突变</span><span>15:26 交卷</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>关键节点比对</h3><span class="cap">考生操作与标准动作</span><div class="right"><span class="tag a">差异 2 处</span></div></div>
+            <table class="tb tight">
+              <thead><tr><th style="width:74px">时间</th><th>考生操作</th><th>标准动作</th><th style="width:70px">结论</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">14:35:20</td><td>首批起飞指令 6 要素</td><td>7 要素齐备后下达</td><td><span class="tag a">扣 3 分</span></td></tr>
+                <tr><td class="mono">14:48:44</td><td>群众报标 C 级待核</td><td>同左，须写明复核方式</td><td><span class="tag g">一致</span></td></tr>
+                <tr><td class="mono">14:52:16</td><td>38 秒内重估前置位置</td><td>≤90 秒内响应</td><td><span class="tag g">及时</span></td></tr>
+                <tr><td class="mono">14:58:12</td><td>未同步撤离触发阈值</td><td>前置与撤离同步给出</td><td><span class="tag a">扣 4 分</span></td></tr>
+                <tr><td class="mono">15:12:05</td><td>文书时间线与指令一致</td><td>同左</td><td><span class="tag g">一致</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="flex col gap12">
+          <div class="card">
+            <div class="card-head"><h3>能力五维</h3><div class="right"><span class="tag line">个人画像</span></div></div>
+            <div data-chart="radar" data-labels="态势研判,任务规划,指令规范,临机决断,协同沟通" data-values="90,85,95,80,63" data-compare="78,72,84,66,75" data-size="172" style="max-width:172px"></div>
+            <div class="legend" style="justify-content:center"><span><i style="background:#14664f"></i>本人</span><span><i style="background:#a9b4ac"></i>本期均值</span></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>错题与薄弱点</h3><div class="right"><span class="tag a">3 项</span></div></div>
+            <div class="list sm">
+              <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">任务书要素完整性</div><div class="t2">缺“完成标志”，同类错 2 次</div></div><div class="rt">-3</div></div>
+              <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">撤离与前置同步</div><div class="t2">知识点 K05-03 · 掌握度 62%</div></div><div class="rt">-4</div></div>
+              <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">协同与信息通报</div><div class="t2">未向医疗组同步安置点变更</div></div><div class="rt">-3</div></div>
+            </div>
+          </div>
+
+          <div class="card fill">
+            <div class="card-head"><h3>档案与证据</h3><div class="right"><span class="tag g">已归档</span></div></div>
+            <div class="kv">
+              <dt>答卷哈希</dt><dd class="mono" style="font-size:10.5px">3f9a…c41d</dd>
+              <dt>佐证包</dt><dd>87 条操作 · 6 张截图 · 12 张抓拍</dd>
+              <dt>双评记录</dt><dd>考官 A 84.5 / 考官 B 82.0</dd>
+              <dt>归档时间</dt><dd class="mono">2026-12-14 17:42</dd>
+              <dt>留存策略</dt><dd>6 年 · 到期销毁须审批</dd>
+            </div>
+            <div class="flex gap8 mt12"><a class="btn sm fill" href="#">校验哈希</a><a class="btn sm fill" href="#">下载档案</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 复盘与档案</span><span>档案归档后不可修改，佐证包可按权限导出</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .seek{position:relative;height:4px;background:#eef0ea;border-radius:2px}
+  .seek i{position:absolute;left:0;top:0;height:4px;background:var(--brand);border-radius:2px}
+  .seek .mk{position:absolute;top:-3px;width:7px;height:10px;border-radius:2px;background:#9fb0a5;transform:translateX(-3px)}
+  .seek .mk.fire{background:var(--fire)}
+</style>
+<style>/* compact */
+  .card{padding:11px 14px}
+  .tb td{padding:4px 10px}
+  .tb th{padding:5px 10px}
+  .bar-row{margin-bottom:5px}
+  .card-head{margin-bottom:8px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

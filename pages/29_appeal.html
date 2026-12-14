@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>复核与申诉仲裁 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="appeal" data-env="考试沙箱 · 隔离部署" data-crumb="考核端 / 复核与申诉仲裁" data-user="周立群" data-post="命题与考务管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>复核与申诉仲裁</h1>
+          <div class="sub">主观题与存疑项进入人工复核队列；双评分差超过阈值自动转第三方仲裁，评分调整须写明依据并留痕，考生申诉按受理、复核、答复三步流转。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="28_evidence.html">调取证据包</a>
+          <a class="btn" href="#">复核规则</a>
+          <a class="btn pri" href="#">提交复核结果</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">待复核</div><div class="vl">12<small>份</small></div><div class="ft">主观题 8 · 存疑项 4</div></div>
+        <div class="stat amber"><div class="lb">双评分差超限</div><div class="vl">3<small>份</small></div><div class="ft">阈值 10 分 · 最大分差 14</div></div>
+        <div class="stat"><div class="lb">处理中申诉</div><div class="vl">2<small>件</small></div><div class="ft">1 件待答复</div></div>
+        <div class="stat ok"><div class="lb">已仲裁</div><div class="vl">1<small>件</small></div><div class="ft">结论：维持原判</div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>复核队列</h3>
+            <span class="cap">按分差与提交时间排序</span>
+            <div class="right"><span class="tag line">12 份</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>考生</th><th>评分项</th><th class="num">机器分</th><th class="num">复核分</th><th>状态</th></tr></thead>
+              <tbody>
+                <tr><td class="strong">王海涛</td><td>主观题 · 复述差异处置</td><td class="num mono">—</td><td class="num mono">18/20</td><td><span class="tag a">复核中</span></td></tr>
+                <tr><td class="strong">李昊</td><td>主观题 · 补救说明</td><td class="num mono">—</td><td class="num mono">—</td><td><span class="tag n">待分配</span></td></tr>
+                <tr style="background:#fdf8f2"><td class="strong">赵晓</td><td>双评分差超限（14 分）</td><td class="num mono">82</td><td class="num mono">68</td><td><span class="tag r">转仲裁</span></td></tr>
+                <tr><td class="strong">孙铭</td><td>存疑 · 指令漏项判定</td><td class="num mono">16</td><td class="num mono">16</td><td><span class="tag g">已确认</span></td></tr>
+                <tr><td class="strong">陈曦</td><td>主观题 · 情报取舍</td><td class="num mono">—</td><td class="num mono">14/20</td><td><span class="tag a">复核中</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="hair"></div>
+          <div class="flex between center">
+            <span class="xs dim">复核人不得为本人考生的任课教师，系统自动回避</span>
+            <div class="flex gap8"><a class="btn sm" href="#">批量分配</a><a class="btn sm pri" href="#">确认选中</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>双评对比 · 赵晓</h3><span class="cap">EX-20261214-01</span><div class="right"><span class="tag r">分差 14</span></div></div>
+          <div class="duo">
+            <div class="duo-col"><span class="lb">评分人 A · 李文博</span><b class="mono">82</b><span class="dim">要点齐、时序合理</span></div>
+            <div class="duo-col"><span class="lb">评分人 B · 孙铭</span><b class="mono">68</b><span class="dim">判为漏报撤离限制</span></div>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim mb8">分歧项</div>
+          <div class="list sm">
+            <div class="list-item" style="padding:5px 0"><div class="bd"><div class="t1">限制条件是否完整</div><div class="t2">A：已提 300m 间距 · B：未提队伍上方禁飞</div></div><div class="rt"><span class="tag a">8 分</span></div></div>
+            <div class="list-item" style="padding:5px 0;border-bottom:0"><div class="bd"><div class="t1">补救主动性</div><div class="t2">A：主动申请增援 · B：未在窗口内发现漏项</div></div><div class="rt"><span class="tag a">6 分</span></div></div>
+          </div>
+          <div class="hair"></div>
+          <div class="kv">
+            <dt>处理方式</dt><dd>分差超阈值，不适用直接取均；转第三方仲裁终裁</dd>
+            <dt>终裁人</dt><dd>未参与本场的考评专家 · 已回避任课关系</dd>
+          </div>
+          <div class="flex gap8 mt12"><a class="btn sm" href="28_evidence.html" style="flex:1;justify-content:center">调取佐证</a><a class="btn sm pri" href="#" style="flex:1;justify-content:center">提交仲裁</a></div>
+        </div>
+      </div>
+
+      <div class="grid g-5-7">
+        <div class="card">
+          <div class="card-head"><h3>申诉流程</h3><span class="cap">APL-2026-014</span><div class="right"><span class="tag a">待答复</span></div></div>
+          <div class="tl">
+            <div class="tl-row"><span class="tl-t mono">12-15 09:12</span><span class="tl-d done"></span><div class="tl-b"><b>考生提交申诉</b><span class="xs dim">申诉理由：判定漏报限制条件与事实不符</span></div></div>
+            <div class="tl-row"><span class="tl-t mono">12-15 10:40</span><span class="tl-d done"></span><div class="tl-b"><b>考务受理并分派复核人</b><span class="xs dim">复核人 陈曦 · 已回避任课关系</span></div></div>
+            <div class="tl-row"><span class="tl-t mono">12-16 14:20</span><span class="tl-d cur"></span><div class="tl-b"><b>调取证据包与回放</b><span class="xs dim">PKG-2841 · 关键片段 R-03 已定位</span></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>评分调整留痕</h3><div class="right"><a class="more xs dim" href="#">全部</a></div></div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>时间</th><th>对象</th><th class="num">原分</th><th class="num">调整后</th><th>依据</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">12-14</td><td>孙铭 · 指令漏项</td><td class="num mono">12</td><td class="num mono">16</td><td class="dim">回放 R-03 确认已提 300m</td></tr>
+                <tr><td class="mono">12-13</td><td>陈曦 · 情报取舍</td><td class="num mono">11</td><td class="num mono">14</td><td class="dim">取舍说明已在结论中体现</td></tr>
+                <tr><td class="mono">12-12</td><td>赵晓 · 双评分差</td><td class="num mono">82/68</td><td class="num mono">75</td><td class="dim">第三方仲裁终裁</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 复核与申诉仲裁</span><span>分差超阈值转仲裁，调整只追加不覆盖</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .duo-col{padding:8px 10px;background:#f8f9f5;border-radius:4px;text-align:center}
+  .duo-col .lb{display:block;font-size:10px;color:var(--ink-4)}
+  .duo-col b{display:block;font-family:var(--mono);font-size:22px;font-weight:600;margin:3px 0 2px}
+  .duo-col .dim{font-size:10px}
+  .opt{display:flex;flex-direction:column;gap:5px}
+  .opt-row{display:flex;gap:8px;padding:6px 8px;border:1px solid var(--line);border-radius:4px}
+  .opt-row.on{background:#f6faf6;border-color:#d6e5d9}
+  .opt-row b{display:block;font-size:11.5px;font-weight:600}
+  .opt-row span{display:block;font-size:10px;color:var(--ink-4);margin-top:1px}
+  .tl{display:flex;flex-direction:column}
+  .tl-row{display:grid;grid-template-columns:60px 12px minmax(0,1fr);gap:10px;align-items:start;padding:5px 0}
+  .tl-t{font-size:10px;color:var(--ink-4)}
+  .tl-d{width:8px;height:8px;border-radius:50%;background:#fff;border:1.6px solid #c3ccc4;margin:4px 0 0 2px;position:relative}
+  .tl-d::after{content:"";position:absolute;left:2px;top:8px;width:1px;height:24px;background:var(--line-2)}
+  .tl-row:last-child .tl-d::after{display:none}
+  .tl-d.done{border-color:var(--brand);background:var(--brand-soft)}
+  .tl-d.cur{border-color:var(--amber);background:#fdf6ef}
+  .tl-b b{display:block;font-size:11.5px;font-weight:600}
+  .tl-b .xs{display:block;margin-top:1px}
+</style>
+<style>/* compact */
+  .card{padding:11px 14px}
+  .tb td{padding:4px 10px}
+  .tb th{padding:5px 10px}
+  .bar-row{margin-bottom:5px}
+  .card-head{margin-bottom:8px}
+  .foot{padding-top:7px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

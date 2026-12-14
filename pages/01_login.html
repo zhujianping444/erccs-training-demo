@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>登录与候考 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+<style>
+  body{background:#eef1ea}
+  .login-wrap{
+    min-height:100vh;display:grid;place-items:center;padding:36px;
+    background:
+      radial-gradient(1000px 500px at 12% -10%, #e3ebe0 0%, rgba(238,241,234,0) 60%),
+      radial-gradient(800px 400px at 100% 110%, #e6ede7 0%, rgba(238,241,234,0) 55%),
+      #eef1ea;
+  }
+  .login-card{
+    width:1080px;max-width:100%;background:#fff;border:1px solid #dfe3da;border-radius:14px;
+    display:grid;grid-template-columns:432px 1fr;overflow:hidden;
+    box-shadow:0 30px 70px -30px rgba(12,26,23,.28);
+  }
+  .login-left{
+    background:#0c1a17;color:#fff;position:relative;padding:30px 32px 26px;
+    display:flex;flex-direction:column;overflow:hidden;
+  }
+  .login-left .bgmap{position:absolute;inset:0;opacity:.13;filter:grayscale(.55)}
+  .login-left::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(12,26,23,.55) 0%,rgba(12,26,23,.15) 34%,rgba(12,26,23,.72) 72%,#0c1a17 100%);
+  }
+  .login-left .bgmap svg{height:100%;width:100%;position:absolute;inset:0}
+  .login-left>*{position:relative}
+  .lg-brand{display:flex;align-items:center;gap:10px}
+  .lg-brand .logo{
+    width:30px;height:30px;border:1px solid rgba(255,255,255,.4);border-radius:7px;
+    display:grid;place-items:center;
+  }
+  .lg-brand .logo svg{width:17px;height:17px}
+  .lg-brand .nm{font-size:16px;font-weight:600;letter-spacing:.02em}
+  .lg-brand .sub{font-size:9px;letter-spacing:.16em;color:rgba(255,255,255,.42);margin-top:2px}
+  .login-left h1{font-size:26px;line-height:1.42;font-weight:600;margin:52px 0 0;letter-spacing:.01em}
+  .login-left h1 em{font-style:normal;color:#a9d3bf}
+  .login-left .desc{font-size:12px;color:rgba(255,255,255,.55);line-height:1.9;margin-top:14px;max-width:32ch}
+  .lg-points{margin-top:auto;display:flex;flex-direction:column;gap:11px;padding-top:26px}
+  .lg-point{display:flex;gap:9px;align-items:flex-start;font-size:11.5px;color:rgba(255,255,255,.72)}
+  .lg-point .ix{
+    flex:0 0 18px;height:18px;border-radius:4px;background:rgba(255,255,255,.09);
+    display:grid;place-items:center;font-family:var(--mono);font-size:9px;color:#a9d3bf;
+  }
+  .lg-foot{display:flex;gap:10px;align-items:center;margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.09);font-size:9.5px;color:rgba(255,255,255,.35);letter-spacing:.05em}
+  .login-right{padding:34px 44px 30px}
+  .lr-head h2{margin:0;font-size:20px;font-weight:600}
+  .lr-head p{margin:6px 0 0;font-size:11.5px;color:var(--ink-3)}
+  .role-tabs{display:flex;gap:0;margin:24px 0 20px;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .role-tabs div{
+    flex:1;text-align:center;padding:8px 0;font-size:12px;color:var(--ink-3);cursor:pointer;
+    border-right:1px solid var(--line-2);background:#fcfcfa;
+  }
+  .role-tabs div:last-child{border-right:0}
+  .role-tabs div.on{background:var(--brand-soft);color:var(--brand-2);font-weight:600}
+  .lf{display:flex;flex-direction:column;gap:13px}
+  .lf-row{display:grid;grid-template-columns:1fr 108px;gap:10px}
+  .lg-input{display:flex;flex-direction:column;gap:5px}
+  .lg-input label{font-size:11px;color:var(--ink-3)}
+  .lg-input input,.lg-input select{
+    height:38px;border:1px solid var(--line);border-radius:6px;padding:0 11px;font-size:13px;
+    font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .lg-input input:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(20,102,79,.08)}
+  .lg-input .hint{font-size:10px;color:var(--ink-4)}
+  .captcha{
+    height:38px;border:1px solid var(--line);border-radius:6px;background:#f5f6f1;
+    display:grid;place-items:center;font-family:var(--mono);font-size:16px;letter-spacing:.24em;
+    color:var(--brand-2);user-select:none;
+  }
+  .lg-actions{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--ink-3);margin-top:2px}
+  .lg-actions label{display:flex;align-items:center;gap:6px}
+  .login-btn{
+    height:42px;border-radius:6px;background:var(--brand);color:#fff;border:0;font-size:13.5px;
+    font-weight:500;cursor:pointer;letter-spacing:.04em;margin-top:4px;
+  }
+  .login-btn:hover{background:var(--brand-2)}
+  .lg-alt{display:flex;gap:10px;margin-top:12px}
+  .lg-alt a{
+    flex:1;height:34px;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;
+    font-size:11.5px;color:var(--ink-2);background:#fff;
+  }
+  .lg-alt a:hover{border-color:#c8cfc6}
+  .lg-note{
+    margin-top:16px;font-size:10.5px;color:var(--ink-4);line-height:1.8;
+    border-top:1px solid var(--line-2);padding-top:12px;
+  }
+  .lg-note b{color:var(--ink-3);font-weight:500}
+</style>
+</head>
+<body>
+<div class="login-wrap">
+  <div class="login-card">
+
+    <div class="login-left">
+      <div class="bgmap" data-map data-no-team data-no-drone></div>
+      <div class="lg-brand">
+        <span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.6 20.4 7v10L12 21.4 3.6 17V7L12 2.6Z" stroke="#8fb9a6" stroke-width="1.2"/><path d="M12 7.2 16.6 9.8v4.4L12 16.8 7.4 14.2V9.8L12 7.2Z" stroke="#e7efe9" stroke-width="1.1"/><circle cx="12" cy="12" r="1.4" fill="#e7efe9"/></svg></span>
+        <div><div class="nm">ERCCS · 训考</div><div class="sub">TRAINING &amp; EXAMINATION</div></div>
+      </div>
+
+      <h1>分级考核与培训平台<br><em>教学沙箱 · 考试沙箱</em></h1>
+      <div class="desc">以教材章节为教学主线，以想定推演为考核核心。教师分步演示、学员同步跟练、考生独立操作、考官三轨判分。</div>
+
+      <div class="lg-points">
+        <div class="lg-point"><span class="ix">01</span><span>教学与实战隔离：分库部署，教学案例全部脱敏</span></div>
+        <div class="lg-point"><span class="ix">02</span><span>三轨判分：机器客观判、考官主观判、否决硬拦截</span></div>
+        <div class="lg-point"><span class="ix">03</span><span>全过程留痕：操作可回放，答卷哈希固化不可篡改</span></div>
+      </div>
+
+      <div class="lg-foot"><span>V1.0</span><span>辽宁省应急管理培训基地</span><span>2026</span></div>
+    </div>
+
+    <div class="login-right">
+      <div class="lr-head">
+        <h2>登录</h2>
+        <p>请选择身份入口，并使用组织分配的账号登录。首次登录须完成设备自检与考场须知确认。</p>
+      </div>
+
+      <div class="role-tabs">
+        <div class="on">教师</div><div>考官</div><div>考生</div><div>管理员</div>
+      </div>
+
+      <div class="lf">
+        <div class="lg-input">
+          <label>组织编号</label>
+          <input value="LN-EM-0312" readonly>
+          <span class="hint">由培训机构统一分配，考试端与教学端编号不同</span>
+        </div>
+        <div class="login-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div class="lg-input"><label>账号</label><input value="teacher.liwb" placeholder="工号或手机号"></div>
+          <div class="lg-input"><label>密码</label><input type="password" value="············"></div>
+        </div>
+        <div class="lf-row">
+          <div class="lg-input"><label>图形验证码</label><input placeholder="请输入右侧四位字符"></div>
+          <div class="lg-input"><label>&nbsp;</label><div class="captcha">7 K 2 M</div></div>
+        </div>
+        <div class="lg-actions">
+          <label><input type="checkbox" checked> 记住本设备（仅限教学终端）</label>
+          <span>忘记密码 · 联系管理员</span>
+        </div>
+        <button class="login-btn">进入教学沙箱</button>
+        <div class="lg-alt">
+          <a href="#">统一身份认证登录</a>
+          <a href="#">扫码登录</a>
+        </div>
+        <div class="lg-note">
+          <b>安全提示</b>　本平台教学数据与实战指挥平台物理分库，账号体系互不通用；登录、教材访问、案例注入、演示与评分均写入不可删除的审计日志。
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

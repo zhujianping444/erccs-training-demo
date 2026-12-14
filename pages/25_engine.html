@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>推演引擎与编排 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="engine" data-env="考试沙箱 · 独立部署" data-crumb="数据与保障 / 推演引擎与编排" data-user="周立群" data-post="命题与考务管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>推演引擎与事件编排</h1>
+          <div class="sub">想定按时间轴自动推进，考生操作实时驱动态势变化；支持分支剧情与条件判断、事件暂停与继续、随机扰动与固定种子、终止条件判定与推演速度配置。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="06_case.html">想定库</a>
+          <a class="btn" href="#">校验编排</a>
+          <a class="btn pri" href="#">保存编排</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">在想定</div><div class="vl">24<small>个</small></div><div class="ft">分幕编排完成 <b>21</b></div></div>
+        <div class="stat"><div class="lb">分幕</div><div class="vl">3<small>幕</small></div><div class="ft">0–8 / 8–25 / 25–40 分钟</div></div>
+        <div class="stat ok"><div class="lb">分支节点</div><div class="vl">7<small>个</small></div><div class="ft">条件命中 <b>4</b> · 未触发 3</div></div>
+        <div class="stat amber"><div class="lb">随机扰动</div><div class="vl">2<small>级</small></div><div class="ft">固定种子 <b class="mono">20261214</b></div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>分幕时间轴</h3>
+            <span class="cap">EX-Z-T06 · 双机组协同 · 40 分钟</span>
+            <div class="right"><span class="tag g">运行中</span><span class="tag line">T+18:42</span></div>
+          </div>
+          <div class="act">
+            <div class="act-row">
+              <div class="act-h"><span class="mono">第 1 幕</span><b>情报汇聚与态势建立</b><span class="dim">0–8 分</span></div>
+              <div class="act-b">
+                <span class="tag line">护林员报告</span><span class="tag line">无人机首批回传</span><span class="tag line">气象站风场</span>
+                <span class="act-r">已释放 · 3 事件</span>
+              </div>
+            </div>
+            <div class="act-row cur">
+              <div class="act-h"><span class="mono">第 2 幕</span><b>处置决策与指令闭环</b><span class="dim">8–25 分</span></div>
+              <div class="act-b">
+                <span class="tag line">风向突变</span><span class="tag line">通信中断 90s</span><span class="tag line">情报矛盾</span><span class="tag line">电量告警</span>
+                <span class="act-r">进行中 · 2/4 已释放</span>
+              </div>
+            </div>
+            <div class="act-row">
+              <div class="act-h"><span class="mono">第 3 幕</span><b>压力处置与失误补救</b><span class="dim">25–40 分</span></div>
+              <div class="act-b">
+                <span class="tag line">道路中断</span><span class="tag line">二次火头</span><span class="tag line">撤离窗口收窄</span>
+                <span class="act-r">待释放 · 3 事件</span>
+              </div>
+            </div>
+          </div>
+          <div class="hair"></div>
+          <div class="grid g4" style="gap:10px">
+            <div class="mini"><span class="lb">推进方式</span><b>时间轴自动</b></div>
+            <div class="mini"><span class="lb">考生驱动</span><b>态势实时变化</b></div>
+            <div class="mini"><span class="lb">暂停/继续</span><b>考官可控制</b></div>
+            <div class="mini"><span class="lb">推演速度</span><b class="mono">1×</b></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>分支条件</h3><span class="cap">7 个节点</span><div class="right"><a class="more xs dim" href="#">新增</a></div></div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>条件</th><th>判定</th><th>转向</th></tr></thead>
+              <tbody>
+                <tr><td class="strong">20 分钟内下达前置令</td><td><span class="tag g">命中</span></td><td class="dim">西线受控</td></tr>
+                <tr><td class="strong">复述差异未更正</td><td><span class="tag g">命中</span></td><td class="dim">记否决项</td></tr>
+                <tr><td class="strong">C 级情报直接采用</td><td><span class="tag g">命中</span></td><td class="dim">态势偏离</td></tr>
+                <tr><td class="strong">电量低于 20% 未返航</td><td><span class="tag g">命中</span></td><td class="dim">强制终止</td></tr>
+                <tr><td class="strong">主动申请增援</td><td><span class="tag n">未触发</span></td><td class="dim">资源加派</td></tr>
+                <tr><td class="strong">启用备频</td><td><span class="tag n">未触发</span></td><td class="dim">链路恢复</td></tr>
+                <tr><td class="strong">撤离路线改道</td><td><span class="tag n">未触发</span></td><td class="dim">队伍绕行</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>终止条件</h3><div class="right"><span class="tag r">4 项</span></div></div>
+          <div class="kv">
+            <dt>时限到达</dt><dd>40 分钟到点自动锁定答卷</dd>
+            <dt>否决项触发</dt><dd>安全红线类否决项命中即终止</dd>
+            <dt>全部目标达成</dt><dd>火线控制 + 撤离完成 + 回报齐备</dd>
+            <dt>设备全失联</dt><dd>连续 3 分钟无回传，转入异常终止</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>随机扰动与种子</h3></div>
+          <div class="kv">
+            <dt>扰动级别</dt><dd>2 级 · 风向与链路随机微扰</dd>
+            <dt>固定种子</dt><dd class="mono">20261214</dd>
+            <dt>同场一致</dt><dd>同场次考生扰动序列一致，保证可比</dd>
+            <dt>重放</dt><dd>按种子可完整复现推演过程</dd>
+          </div>
+          <div class="notice info mt12" style="font-size:10.5px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="8.6" stroke-width="1.3"/><path d="M12 11v5M12 8v.1" stroke-width="1.4"/></svg>
+            <span>扰动只改变表现，不改变评分点判定口径；随机序列写入日志，可核验。</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>引擎运行状态</h3><div class="right"><span class="pill"><i class="dot"></i>正常</span></div></div>
+          <div class="kv">
+            <dt>事件队列</dt><dd>待释放 3 · 已释放 5 · 丢弃 0</dd>
+            <dt>推演帧间隔</dt><dd class="mono">200 ms · 抖动 8 ms</dd>
+            <dt>考生指令延迟</dt><dd class="mono">P95 240 ms</dd>
+            <dt>异常重启</dt><dd>本场 0 次 · 断点续推已启用</dd>
+          </div>
+          <div class="hair"></div>
+          <div class="bar-row" style="margin-bottom:0"><span class="n">引擎负载</span><span class="bar"><i style="width:42%"></i></span><span class="v">42%</span></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 推演引擎与编排</span><span>同场同种子，扰动一致；终止即锁定，不可续答</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .act{display:flex;flex-direction:column;gap:6px}
+  .act-row{border:1px solid var(--line);border-radius:4px;padding:7px 9px;background:#fbfcfa}
+  .act-row.cur{background:#f6faf6;border-color:#d9e6db}
+  .act-h{display:flex;align-items:center;gap:8px;font-size:11.5px}
+  .act-h .mono{font-size:9px;color:var(--ink-4);letter-spacing:.06em}
+  .act-h b{font-weight:600;flex:1}
+  .act-h .dim{font-size:10px}
+  .act-b{display:flex;align-items:center;gap:5px;margin-top:5px;flex-wrap:wrap}
+  .act-r{margin-left:auto;font-size:10px;color:var(--ink-4)}
+  .mini{background:#f7f8f4;border-radius:4px;padding:6px 8px}
+  .mini .lb{display:block;font-size:9.5px;color:var(--ink-4)}
+  .mini b{display:block;font-size:11.5px;margin-top:1px;font-weight:600}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

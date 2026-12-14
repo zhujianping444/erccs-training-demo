@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>成绩发布与证书 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="cert" data-env="考试沙箱 · 隔离部署" data-crumb="数据与保障 / 成绩发布与证书" data-user="周立群" data-post="命题与考务管理员" data-avatar="周">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>成绩发布与证书</h1>
+          <div class="sub">按场次生成成绩单，复核与仲裁完结后方可发布；发布后按范围控制可见性，成绩单显示终裁分与等级结论，并据此生成能力画像与证书。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="14_analytics.html">分析与画像</a>
+          <a class="btn" href="#">导出成绩</a>
+          <a class="btn pri" href="#">发布成绩</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">本场成绩单</div><div class="vl">86<small>份</small></div><div class="ft">已发布 <b>74</b> · 待发布 12</div></div>
+        <div class="stat ok"><div class="lb">通过率</div><div class="vl">76.7<small>%</small></div><div class="ft">66 人合格 · 20 人未通过</div></div>
+        <div class="stat"><div class="lb">平均分</div><div class="vl">76.4</div><div class="ft">最高 92 · 最低 48</div></div>
+        <div class="stat amber"><div class="lb">证书</div><div class="vl">68<small>份</small></div><div class="ft">已生成 · 待用印</div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>场次成绩单</h3>
+            <span class="cap">EX-20261214-01 · 中级实操卷 A</span>
+            <div class="right"><span class="tag line">终裁分</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>考生</th><th class="num">机器分</th><th class="num">复核分</th><th class="num">终裁分</th><th>等级</th><th>状态</th></tr></thead>
+              <tbody>
+                <tr><td class="strong">王海涛</td><td class="num mono">74</td><td class="num mono">76</td><td class="num mono strong">76</td><td><span class="tag g">中级</span></td><td><span class="tag g">已发布</span></td></tr>
+                <tr><td class="strong">赵晓</td><td class="num mono">75</td><td class="num mono">75</td><td class="num mono strong">75</td><td><span class="tag g">中级</span></td><td><span class="tag g">已发布</span></td></tr>
+                <tr><td class="strong">孙铭</td><td class="num mono">82</td><td class="num mono">82</td><td class="num mono strong">82</td><td><span class="tag g">中级</span></td><td><span class="tag g">已发布</span></td></tr>
+                <tr style="background:#fdf8f2"><td class="strong">李昊</td><td class="num mono">58</td><td class="num mono">61</td><td class="num mono strong">61</td><td><span class="tag a">未达中级</span></td><td><span class="tag a">待发布</span></td></tr>
+                <tr style="background:#fdf8f2"><td class="strong">陈曦</td><td class="num mono">88</td><td class="num mono">—</td><td class="num mono strong">—</td><td><span class="tag n">待仲裁</span></td><td><span class="tag n">锁定</span></td></tr>
+                <tr><td class="strong">刘洋</td><td class="num mono">48</td><td class="num mono">48</td><td class="num mono strong">48</td><td><span class="tag r">不合格</span></td><td><span class="tag a">待发布</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="hair"></div>
+          <div class="flex between center">
+            <span class="xs dim">存在未完结仲裁或申诉的成绩不得发布，系统自动拦截</span>
+            <div class="flex gap8"><a class="btn sm" href="#">生成成绩单</a><a class="btn sm pri" href="#">发布选中</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>发布控制</h3><div class="right"><span class="pill warn"><i class="dot"></i>待发布 12</span></div></div>
+          <div class="kv">
+            <dt>前置条件</dt><dd>复核完成 · 仲裁结案 · 申诉答复完毕</dd>
+            <dt>可见范围</dt><dd>考生本人 + 本班教师 + 考务组</dd>
+            <dt>发布时间</dt><dd class="mono">12-16 09:00（定时）</dd>
+            <dt>撤销发布</dt><dd>仅考务管理员可撤销，撤销须留痕</dd>
+            <dt>成绩有效期</dt><dd>2 年 · 逾期须重新考核</dd>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim mb8">发布后考生可见内容</div>
+          <div class="flex gap6" style="flex-wrap:wrap">
+            <span class="tag line">总分与等级</span><span class="tag line">分项得分</span><span class="tag line">失分点说明</span><span class="tag line">能力画像</span><span class="tag n">他人成绩</span><span class="tag n">判分字段原文</span>
+          </div>
+          <div class="notice info mt12" style="font-size:10.5px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="8.6" stroke-width="1.3"/><path d="M12 11v5M12 8v.1" stroke-width="1.4"/></svg>
+            <span>考生端不展示评分规则引擎的判定字段与权重，仅展示结论与可复核依据。</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>能力画像 · 王海涛</h3><div class="right"><a class="more xs dim" href="14_analytics.html">详情</a></div></div>
+          <div class="flex center" style="justify-content:center">
+            <div data-chart="radar" data-labels="研判,规划,指令,决断,协同" data-values="78,72,66,74,80" data-size="150" style="max-width:170px"></div>
+          </div>
+          <div class="legend" style="justify-content:center"><span><i style="background:#14664f"></i>本场</span></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>班级与考点统计</h3><span class="cap">近 30 天</span></div>
+          <div class="kv">
+            <dt>沈阳考点</dt><dd>136 人次 · 通过率 82.4%</dd>
+            <dt>铁岭考点</dt><dd>98 人次 · 通过率 76.5%</dd>
+            <dt>线上考点</dt><dd>78 人次 · 通过率 71.8%</dd>
+            <dt>本科 2 班</dt><dd>32 人 · 均分 78.6 · 通过 26</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>证书生成</h3><div class="right"><span class="tag g">68 份</span></div></div>
+          <div class="kv">
+            <dt>证书编号</dt><dd class="mono">ERCCS-2026-0001 起顺序编</dd>
+            <dt>要素</dt><dd>姓名、等级、场次、有效期、二维码核验</dd>
+            <dt>用印</dt><dd>待用印 → 已用印 → 已发放</dd>
+            <dt>核验</dt><dd>扫码查询真伪，返回成绩与等级</dd>
+          </div>
+          <div class="hair"></div>
+          <div class="flex gap8"><a class="btn sm" href="#" style="flex:1;justify-content:center">批量生成</a><a class="btn sm pri" href="#" style="flex:1;justify-content:center">提交用印</a></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 成绩发布与证书</span><span>复核未完结不发布，发布后可撤销但留痕</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

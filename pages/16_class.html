@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>班级与学员 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="class" data-env="教学沙箱 · 独立部署" data-crumb="数据与保障 / 班级与学员" data-user="李文博" data-post="授课教师" data-avatar="李">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>班级与学员</h1>
+          <div class="sub">班级创建与学员批量导入，按学期维护教学进度与演示排期；学员档案记录跟练完成度、考核成绩与三级成长路径，支持按班级、学期与教师维度授权课程。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">导入学员</a>
+          <a class="btn" href="#">课程表</a>
+          <a class="btn" href="23_quiz.html">随堂作业</a>
+          <a class="btn" href="24_material.html">讲义生成</a>
+          <a class="btn pri" href="#">新建班级</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">班级</div><div class="vl">3</div><div class="ft">2024 级 · 秋季学期</div></div>
+        <div class="stat"><div class="lb">在册学员</div><div class="vl">128</div><div class="ft">在读 <b>126</b> · 休学 2</div></div>
+        <div class="stat ok"><div class="lb">平均教学进度</div><div class="vl">72<small>%</small></div><div class="ft">第六章已开课</div></div>
+        <div class="stat amber"><div class="lb">待完成跟练</div><div class="vl">14<small>人</small></div><div class="ft">超 7 天未提交 5 人</div></div>
+      </div>
+
+      <div class="grid" style="grid-template-columns:318px minmax(0,1fr)">
+
+        <div class="flex col gap12">
+          <div class="card">
+            <div class="card-head"><h3>班级列表</h3><div class="right"><span class="tag n">3</span></div></div>
+            <div class="class-item on">
+              <div class="flex between center"><span class="ci-nm">2024 级指挥 2 班</span><span class="tag g">进行中</span></div>
+              <div class="ci-meta">60 人 · 教师 李文博 · 24 学时</div>
+              <div class="bar mt8"><i style="width:78%"></i></div>
+              <div class="flex between xs dim mt4"><span>进度 78%</span><span>第六章</span></div>
+            </div>
+            <div class="class-item">
+              <div class="flex between center"><span class="ci-nm">2024 级指挥 1 班</span><span class="tag g">进行中</span></div>
+              <div class="ci-meta">42 人 · 教师 张晓东 · 24 学时</div>
+              <div class="bar mt8"><i style="width:71%"></i></div>
+              <div class="flex between xs dim mt4"><span>进度 71%</span><span>第六章</span></div>
+            </div>
+            <div class="class-item">
+              <div class="flex between center"><span class="ci-nm">2023 级指挥 3 班</span><span class="tag a">待开课</span></div>
+              <div class="ci-meta">26 人 · 教师 王海涛 · 18 学时</div>
+              <div class="bar mt8"><i style="width:12%"></i></div>
+              <div class="flex between xs dim mt4"><span>进度 12%</span><span>第二章</span></div>
+            </div>
+          </div>
+
+          <div class="card fill">
+            <div class="card-head"><h3>学期与排期</h3><div class="right"><span class="tag line">秋季学期</span></div></div>
+            <div class="kv">
+              <dt>学期起止</dt><dd class="mono">2026-09-01 至 2027-01-15</dd>
+              <dt>教学周</dt><dd>第 15 周 / 共 18 周</dd>
+              <dt>下次演示</dt><dd class="mono">12-16 09:00 第 6.3 节</dd>
+              <dt>下次考核</dt><dd class="mono">12-18 14:30 中级实操</dd>
+            </div>
+            <div class="hair"></div>
+            <div class="list sm">
+              <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">本周演示 2 场</div><div class="t2">2 班 / 1 班 · 已完成 1 场</div></div><div class="rt">待排</div></div>
+              <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">跨班案例共享</div><div class="t2">SEN-Z-T06 已共享至 1 班</div></div><div class="rt">生效</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>2024 级指挥 2 班 · 学员名单</h3>
+            <span class="cap">60 人 · 按跟练完成度排序</span>
+            <div class="right">
+              <div class="search" style="width:170px">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="6.4" stroke-width="1.3"/><path d="m16 16 4 4" stroke-width="1.3"/></svg>
+                <input class="input" placeholder="姓名 / 学号">
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>学员</th><th>学号</th><th>最高等级</th><th>跟练完成</th><th class="num">最近成绩</th><th>状态</th><th style="width:60px"></th></tr></thead>
+              <tbody>
+                <tr><td class="strong">王海涛</td><td class="mono">2024-0312</td><td><span class="lvl z">中级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:100%"></i></span><span class="xs dim mono">5/5</span></div></td><td class="num">86.5</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">刘思远</td><td class="mono">2024-0318</td><td><span class="lvl j">初级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:100%"></i></span><span class="xs dim mono">5/5</span></div></td><td class="num">91.0</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">陈亦然</td><td class="mono">2024-0321</td><td><span class="lvl z">中级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:80%"></i></span><span class="xs dim mono">4/5</span></div></td><td class="num">58.5</td><td><span class="tag a">待补考</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">赵鹏</td><td class="mono">2024-0326</td><td><span class="lvl g">高级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:100%"></i></span><span class="xs dim mono">5/5</span></div></td><td class="num">77.0</td><td><span class="tag a">待仲裁</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">孙铭</td><td class="mono">2024-0330</td><td><span class="lvl j">初级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:60%"></i></span><span class="xs dim mono">3/5</span></div></td><td class="num">72.0</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">周雪</td><td class="mono">2024-0333</td><td><span class="lvl j">初级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:80%"></i></span><span class="xs dim mono">4/5</span></div></td><td class="num">80.5</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">李昊</td><td class="mono">2024-0336</td><td><span class="lvl z">中级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:40%"></i></span><span class="xs dim mono">2/5</span></div></td><td class="num">64.0</td><td><span class="tag r">超期未完成</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">郑天</td><td class="mono">2024-0341</td><td><span class="lvl j">初级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:100%"></i></span><span class="xs dim mono">5/5</span></div></td><td class="num">83.0</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+                <tr><td class="strong">马骁</td><td class="mono">2024-0345</td><td><span class="lvl z">中级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:80%"></i></span><span class="xs dim mono">4/5</span></div></td><td class="num">79.5</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+              <tr><td class="strong">高博</td><td class="mono">2024-0346</td><td><span class="lvl z">初级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:60%"></i></span><span class="xs dim mono">3/5</span></div></td><td class="num">74.0</td><td><span class="tag g">在读</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+              <tr><td class="strong">杜航</td><td class="mono">2024-0347</td><td><span class="lvl z">初级</span></td><td><div class="flex center gap6"><span class="bar" style="width:56px"><i style="width:40%"></i></span><span class="xs dim mono">2/5</span></div></td><td class="num">68.5</td><td><span class="tag a">待补考</span></td><td><div class="tb-actions"><a href="13_replay.html">档案</a></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="flex between center mt12">
+            <span class="xs dim">显示 1 至 11 条，共 60 条</span>
+            <div class="flex gap6"><span class="btn sm">上一页</span><span class="btn sm pri">1</span><span class="btn sm">2</span><span class="btn sm">3</span><span class="btn sm">下一页</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 班级与学员</span><span>学员数据仅在教学沙箱内使用，不回流实战平台</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .class-item{border:1px solid var(--line);border-radius:6px;padding:8px 11px;margin-bottom:7px;background:#fff}
+  .class-item.on{border-color:#bcd2c6;background:#f8fbf8}
+  .class-item:last-child{margin-bottom:0}
+  .ci-nm{font-size:12.5px;font-weight:600;color:var(--ink)}
+  .ci-meta{font-size:10.5px;color:var(--ink-4);margin-top:3px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

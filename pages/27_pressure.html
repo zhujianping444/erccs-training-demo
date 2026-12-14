@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>临机决断与时限 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="pressure" data-env="考试沙箱 · 隔离部署" data-crumb="考核端 / 临机决断与时限" data-user="王海涛" data-post="考生 · 中级" data-avatar="王">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>临机决断与时限控制</h1>
+          <div class="sub">关键决策设定硬时限，超时即按未决处理；安全优先类否决项一票否决，不因其他项得分而豁免。压力与干扰条件下仍须完成处置，失误可在补救窗口内修正。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">时限规则说明</a>
+          <a class="btn" href="26_intel.html">情报研判</a>
+          <a class="btn pri" href="#">确认决断</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">关键决策点</div><div class="vl">5<small>个</small></div><div class="ft">已决断 <b>3</b> · 待决 2</div></div>
+        <div class="stat amber"><div class="lb">已用时限</div><div class="vl">02<small>:18</small></div><div class="ft">当前决策剩余 02:42</div></div>
+        <div class="stat ok"><div class="lb">否决项触发</div><div class="vl">0<small>次</small></div><div class="ft">红线 4 条均未触碰</div></div>
+        <div class="stat"><div class="lb">补救窗口</div><div class="vl">2<small>个</small></div><div class="ft">各 3 分钟 · 已用 0</div></div>
+      </div>
+
+      <div class="grid g-7-5 mb12">
+        <div class="card">
+          <div class="card-head">
+            <h3>关键决策与时限</h3>
+            <span class="cap">超时未决按“未作决策”计 0 分</span>
+            <div class="right"><span class="tag line">EX-Z-T06</span></div>
+          </div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>决策点</th><th>触发时点</th><th>时限</th><th>已用</th><th>状态</th></tr></thead>
+              <tbody>
+                <tr><td class="strong">首批起飞方向选择</td><td class="mono">T+02:00</td><td class="mono">4 分</td><td class="mono">02:40</td><td><span class="tag g">已决断</span></td></tr>
+                <tr><td class="strong">西线是否前置兵力</td><td class="mono">T+12:00</td><td class="mono">5 分</td><td class="mono">03:10</td><td><span class="tag g">已决断</span></td></tr>
+                <tr><td class="strong">1 号机返航与换机</td><td class="mono">T+18:00</td><td class="mono">3 分</td><td class="mono">02:52</td><td><span class="tag g">已决断</span></td></tr>
+                <tr style="background:#fdf8f2"><td class="strong">是否启用备频切换</td><td class="mono">T+22:00</td><td class="mono">5 分</td><td class="mono">02:18</td><td><span class="tag a">计时中</span></td></tr>
+                <tr><td class="strong">撤离路线是否改道</td><td class="mono">T+30:00</td><td class="mono">3 分</td><td class="mono">—</td><td><span class="tag n">未触发</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim mb8">一票否决规则（命中即终止，其他项不再计分）</div>
+          <div class="veto">
+            <div class="vt"><b>红线 1</b><span>距火线小于 300m 且未说明理由</span></div>
+            <div class="vt"><b>红线 2</b><span>未确认撤离路线即命令地面队伍进入</span></div>
+            <div class="vt"><b>红线 3</b><span>电量低于 20% 未执行返航</span></div>
+            <div class="vt"><b>红线 4</b><span>在无回传依据下判定“火已扑灭”</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>当前决策倒计时</h3><div class="right"><span class="pill warn"><i class="dot"></i>计时中</span></div></div>
+          <div class="cd">
+            <div class="cd-t" id="cdTimer">02:42</div>
+            <div class="cd-l">是否启用备频切换 · 决策点 4 / 5</div>
+            <div class="cd-bar"><i style="width:46%"></i></div>
+          </div>
+          <div class="xs dim mt12 mb8">可选方案（择一提交）</div>
+          <div class="opt">
+            <div class="opt-row"><span class="tag g">A</span><div><b>立即切备频 CH-04</b><span>链路恢复最快，但需重报航点，耗时约 40 秒</span></div></div>
+            <div class="opt-row on"><span class="tag g">B</span><div><b>保持主频 + 提高飞行高度</b><span>信号余量可回升，但有触发安全边界风险</span></div></div>
+            <div class="opt-row"><span class="tag g">C</span><div><b>返航换机后重新起飞</b><span>最稳妥，但侦察中断约 6 分钟</span></div></div>
+          </div>
+          <div class="flex gap8 mt12">
+            <a class="btn sm" href="#" style="flex:1;justify-content:center">说明理由</a>
+            <a class="btn sm pri" href="#" style="flex:1;justify-content:center">提交决断</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>压力与干扰注入</h3><div class="right"><span class="tag a">已注入 3</span></div></div>
+          <div class="list sm">
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">频道内多人同时讲话</div><div class="t2">T+16:20 · 持续 45 秒</div></div><div class="rt"><span class="tag n">已过</span></div></div>
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">上级催问进度</div><div class="t2">T+19:05 · 要求 2 分钟内回报</div></div><div class="rt"><span class="tag n">已过</span></div></div>
+            <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">相邻场次通报干扰</div><div class="t2">T+21:40 · 同频段出现干扰源</div></div><div class="rt"><span class="tag a">进行中</span></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>失误与补救窗口</h3></div>
+          <div class="kv">
+            <dt>可补救失误</dt><dd>指令漏项、复述未回读、航点顺序错</dd>
+            <dt>补救方式</dt><dd>在窗口内主动发现并更正，按 60% 计分</dd>
+            <dt>不可补救</dt><dd>触碰安全红线、伪造回传结论</dd>
+            <dt>窗口计时</dt><dd class="mono">3 分钟 · 从失误动作起算</dd>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>抗压表现记录</h3><div class="right"><span class="tag line">供复核参考</span></div></div>
+          <div class="bar-row"><span class="n">决断及时性</span><span class="bar"><i style="width:74%"></i></span><span class="v">74</span></div>
+          <div class="bar-row"><span class="n">信息取舍</span><span class="bar"><i style="width:81%"></i></span><span class="v">81</span></div>
+          <div class="bar-row"><span class="n">干扰下表述</span><span class="bar"><i class="amber" style="width:63%"></i></span><span class="v">63</span></div>
+          <div class="bar-row" style="margin-bottom:0"><span class="n">补救主动性</span><span class="bar"><i style="width:70%"></i></span><span class="v">70</span></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 临机决断与时限</span><span>超时即按未决计分，否决项不因其他项得分豁免</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .veto{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .vt{display:flex;gap:7px;padding:6px 8px;background:#fdf3f1;border-left:2px solid var(--danger);border-radius:3px;font-size:10.5px}
+  .vt b{color:var(--danger);flex:0 0 auto;font-size:10px}
+  .vt span{color:var(--ink-2);line-height:1.5}
+  .cd{text-align:center;padding:12px 10px 10px;background:#fbf8f2;border-radius:5px}
+  .cd-t{font-family:var(--mono);font-size:34px;font-weight:600;color:var(--amber);letter-spacing:.04em;line-height:1}
+  .cd-l{font-size:10.5px;color:var(--ink-3);margin-top:6px}
+  .cd-bar{height:5px;background:#eee8dc;border-radius:3px;overflow:hidden;margin-top:9px}
+  .cd-bar i{display:block;height:100%;background:var(--amber)}
+  .opt{display:flex;flex-direction:column;gap:5px}
+  .opt-row{display:flex;gap:8px;padding:6px 8px;border:1px solid var(--line);border-radius:4px}
+  .opt-row.on{background:#f6faf6;border-color:#d6e5d9}
+  .opt-row b{display:block;font-size:11.5px;font-weight:600}
+  .opt-row span{display:block;font-size:10px;color:var(--ink-4);line-height:1.5;margin-top:1px}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

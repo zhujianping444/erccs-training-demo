@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>指令与复述确认 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="command" data-env="教学沙箱 · 独立部署" data-crumb="教学端 / 指令与复述确认" data-user="李文博" data-post="授课教师" data-avatar="李">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>指令下达与复述确认</h1>
+          <div class="sub">以字段化方式生成结构化指令，强制走完“下达、复述、回读、确认”闭环；支持标准术语校验、信息修正与撤回，以及向上管理汇报演练。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="#">术语库</a>
+          <a class="btn" href="#">撤回记录</a>
+          <a class="btn pri" href="04_teach.html">进入演示</a>
+        </div>
+      </div>
+
+      <div class="grid g4 mb12">
+        <div class="stat brand"><div class="lb">本次演练指令</div><div class="vl">6<small>条</small></div><div class="ft">闭环完成 <b>5</b> · 撤回 1</div></div>
+        <div class="stat ok"><div class="lb">复述一致率</div><div class="vl">83<small>%</small></div><div class="ft">差异项 <b>1</b> 处已更正</div></div>
+        <div class="stat"><div class="lb">术语库</div><div class="vl">126<small>条</small></div><div class="ft">合规校验自动触发</div></div>
+        <div class="stat amber"><div class="lb">闭环耗时</div><div class="vl">42<small>秒</small></div><div class="ft">教学达标线 60 秒</div></div>
+      </div>
+
+      <div class="grid g-5-7 mb12">
+        <div class="card">
+          <div class="card-head"><h3>结构化指令生成</h3><span class="cap">字段缺项不可下达</span></div>
+          <div class="fld">
+            <div class="fld-row"><span class="fld-k">指令类型</span><span class="fld-v"><span class="tag b">侦察任务</span><span class="tag line">任务变更</span></span></div>
+            <div class="fld-row"><span class="fld-k">受令方</span><span class="fld-v strong">1 号机组（机长 王海涛）</span></div>
+            <div class="fld-row"><span class="fld-k">任务内容</span><span class="fld-v">沿东南侧 6 个航点实施火线侦察，重点拍摄东线火头</span></div>
+            <div class="fld-row"><span class="fld-k">作业区域</span><span class="fld-v mono">松岭镇 031 乡道以东 · 格网 E5–E7</span></div>
+            <div class="fld-row"><span class="fld-k">时限</span><span class="fld-v">14:40 前完成首轮回传，超时即返航</span></div>
+            <div class="fld-row"><span class="fld-k">回报要求</span><span class="fld-v">每航点回传坐标与火线走向，异常即时报告</span></div>
+            <div class="fld-row"><span class="fld-k">限制条件</span><span class="fld-v">距火线不小于 300m，不得进入地面队伍上方</span></div>
+            <div class="fld-row"><span class="fld-k">频点</span><span class="fld-v mono">CH-03 · 备频 CH-04</span></div>
+          </div>
+          <div class="flex gap8 mt12">
+            <a class="btn sm" href="#" style="flex:1;justify-content:center">保存草稿</a>
+            <a class="btn sm pri" href="#" style="flex:1;justify-content:center">下达指令</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>指令文本与闭环</h3>
+            <span class="cap">生成话术按三段式输出</span>
+            <div class="right"><span class="tag g">术语合规</span></div>
+          </div>
+          <div class="quote">
+            <div class="q-lb">下达</div>
+            <div class="q-tx">“1 号机，我是指挥所。任务：沿东南侧六个航点实施火线侦察，重点拍摄东线火头。区域：031 乡道以东，格网 E5 至 E7。时限：14 时 40 分前完成首轮回传，超时返航。回报：每航点报坐标与火线走向。限制：距火线三百米以上，不得进入地面队伍上方。完毕。”</div>
+          </div>
+          <div class="quote rpt">
+            <div class="q-lb">复述</div>
+            <div class="q-tx">“1 号机收到：东南侧六航点火线侦察，重点东线火头；区域 031 乡道以东 E5 至 E7；14 时 40 分前首轮回传，超时返航；每点报坐标与走向；距火线三百米以上，不进入地面队伍上方。完毕。”</div>
+          </div>
+          <div class="notice warn mt12" style="font-size:10.5px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 4 21 19.5H3L12 4Z" stroke-width="1.3"/><path d="M12 9.5v4M12 16.4v.1" stroke-width="1.4"/></svg>
+            <span>复述差异：受令方漏报“备频 CH-04”。须回读更正后重新复述，未更正不得进入执行态。</span>
+          </div>
+          <div class="flow4">
+            <div class="f4 on"><i>1</i><b>下达</b><span>三段式输出</span></div>
+            <div class="f4 on"><i>2</i><b>复述</b><span>逐段回读</span></div>
+            <div class="f4 cur"><i>3</i><b>回读校验</b><span>差异 1 处</span></div>
+            <div class="f4"><i>4</i><b>确认执行</b><span>待确认</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-head"><h3>标准术语校验</h3><div class="right"><span class="tag line">126 条</span></div></div>
+          <div class="table-wrap">
+            <table class="tb tight">
+              <thead><tr><th>原表述</th><th>标准术语</th><th>结果</th></tr></thead>
+              <tbody>
+                <tr><td class="dim">“你往东边飞一下”</td><td class="strong">“沿 031 乡道以东实施侦察”</td><td><span class="tag g">已规范</span></td></tr>
+                <tr><td class="dim">“快点回传”</td><td class="strong">“14:40 前完成首轮回传”</td><td><span class="tag g">已规范</span></td></tr>
+                <tr><td class="dim">“注意安全”</td><td class="strong">“距火线 300m 以上，禁入队伍上方”</td><td><span class="tag g">已规范</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>修正与撤回</h3><div class="right"><a class="more xs dim" href="#">全部</a></div></div>
+          <div class="list sm">
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">14:31 修正 · 时限由 15:00 改为 14:40</div><div class="t2">已重新复述 · 闭环完成</div></div><div class="rt"><span class="tag g">已生效</span></div></div>
+            <div class="list-item" style="padding:6px 0"><div class="bd"><div class="t1">14:22 撤回 · 2 号机测绘任务</div><div class="t2">因风向突变，改为待命 · 已通知</div></div><div class="rt"><span class="tag n">已撤回</span></div></div>
+            <div class="list-item" style="padding:6px 0;border-bottom:0"><div class="bd"><div class="t1">14:08 修正 · 频点 CH-05 改 CH-06</div><div class="t2">规避同频干扰 · 闭环完成</div></div><div class="rt"><span class="tag g">已生效</span></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>向上管理汇报</h3><span class="cap">演练模板</span></div>
+          <div class="kv">
+            <dt>结论先行</dt><dd>东线火头已控，西线需增援 1 组</dd>
+            <dt>依据</dt><dd>6 个航点回传 · 过火面约 12 公顷</dd>
+            <dt>请求</dt><dd>调 2 号机转西线，时限 15:10</dd>
+            <dt>风险</dt><dd>风力增至 6 级，撤离路线可能中断</dd>
+          </div>
+          <div class="hair"></div>
+          <div class="flex between center xs dim"><span>汇报结构：结论 · 依据 · 请求 · 风险</span><a href="#" style="color:var(--brand)">生成话术</a></div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 指令与复述确认</span><span>未完成复述回读的指令不计入有效下达</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .fld{display:flex;flex-direction:column}
+  .fld-row{display:grid;grid-template-columns:66px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px dashed var(--line-2);font-size:11.5px}
+  .fld-row:last-child{border-bottom:0}
+  .fld-k{color:var(--ink-4);font-size:10.5px}
+  .fld-v{color:var(--ink-2);line-height:1.6}
+  .fld-v .tag{margin-right:4px}
+  .quote{position:relative;padding:8px 10px 8px 34px;background:#f6f9f5;border-radius:4px;margin-top:8px}
+  .quote.rpt{background:#f7f8f4}
+  .q-lb{position:absolute;left:9px;top:9px;font-size:9.5px;color:var(--brand);letter-spacing:.06em}
+  .quote.rpt .q-lb{color:var(--ink-3)}
+  .q-tx{font-size:11.5px;line-height:1.75;color:var(--ink-2)}
+  .flow4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+  .f4{padding:7px 8px;border:1px solid var(--line);border-radius:4px;font-size:10.5px;color:var(--ink-3)}
+  .f4 i{display:block;font-style:normal;font-size:9px;color:var(--ink-4);margin-bottom:3px}
+  .f4 b{display:block;font-size:11.5px;color:var(--ink)}
+  .f4 span{display:block;margin-top:2px;font-size:10px}
+  .f4.on{background:#f5f9f5;border-color:#d8e5da}
+  .f4.on b{color:var(--brand)}
+  .f4.cur{background:#fdf6ef;border-color:#f0dcc6}
+  .f4.cur b{color:var(--amber)}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+

@@ -1,1 +1,0 @@
-# erccs-training-demo

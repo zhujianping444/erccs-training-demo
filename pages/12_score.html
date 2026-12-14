@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>评分台 · ERCCS-05</title>
+<link rel="stylesheet" href="../assets/app.css">
+</head>
+<body data-page="score" data-env="考试沙箱 · 独立部署" data-crumb="考核端 / 评分台" data-user="赵建国" data-post="主考官" data-avatar="赵">
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="page">
+
+      <div class="page-head">
+        <div>
+          <h1>评分台</h1>
+          <div class="sub">三轨判分：机器客观判先给出时限与要素结论，考官就态势判断与优先级取舍独立打分，否决项命中即判不达标并终止计分；双评取均，分差超阈值转仲裁。</div>
+        </div>
+        <div class="head-actions">
+          <a class="btn" href="13_replay.html">查看回放</a>
+          <a class="btn" href="#">暂存</a>
+          <a class="btn" href="29_appeal.html">复核仲裁</a>
+          <a class="btn" href="28_evidence.html">证据链</a>
+          <a class="btn pri" href="#">提交评分</a>
+        </div>
+      </div>
+
+      <div class="grid g6 mb12">
+        <div class="stat"><div class="lb">考生</div><div class="vl" style="font-size:19px;margin-top:12px">王海涛</div><div class="ft"><b>LN-2026-0342</b></div></div>
+        <div class="stat"><div class="lb">科目</div><div class="vl mono" style="font-size:16px;margin-top:14px">SEN-Z-T06-03</div><div class="ft">双机组协同指令</div></div>
+        <div class="stat water"><div class="lb">客观判</div><div class="vl">42<small>/ 45</small></div><div class="ft">要素 1 项扣分</div></div>
+        <div class="stat amber"><div class="lb">主观判（双评均）</div><div class="vl">44.5<small>/ 55</small></div><div class="ft">分差 2.5 · 不触发仲裁</div></div>
+        <div class="stat ok"><div class="lb">当前总分</div><div class="vl">86.5</div><div class="ft">达标线 <b>60</b></div></div>
+        <div class="stat"><div class="lb">否决项</div><div class="vl">0<small>项</small></div><div class="ft">未命中 · 正常计分</div></div>
+      </div>
+
+      <div class="split score">
+
+        <div class="card">
+          <div class="card-head">
+            <h3>答卷与操作留痕</h3>
+            <span class="cap">全程不可篡改日志 · 可逐条回放</span>
+            <div class="right"><span class="tag line">哈希已固化</span></div>
+          </div>
+          <div class="tl compact">
+            <div class="tl-item on"><div class="tt">14:31:08</div><div class="tx"><b>接警定级</b>　三级响应 · 用时 4 分 12 秒（限时 5 分钟）<span class="tag g" style="margin-left:6px">通过</span></div></div>
+            <div class="tl-item on"><div class="tt">14:35:20</div><div class="tx"><b>首批起飞指令</b>　要素 6/7 · 缺“Done What”<span class="tag a" style="margin-left:6px">扣 3 分</span></div></div>
+            <div class="tl-item on"><div class="tt">14:41:02</div><div class="tx"><b>复述确认</b>　机组复述完整，频点二次确认<span class="tag g" style="margin-left:6px">通过</span></div></div>
+            <div class="tl-item on"><div class="tt">14:48:44</div><div class="tx"><b>情报标注</b>　航拍 A 级 · 群众报 C 级待核<span class="tag g" style="margin-left:6px">通过</span></div></div>
+            <div class="tl-item fire"><div class="tt">14:52:16</div><div class="tx"><b>压力事件响应</b>　风向突变后 38 秒重估前置位置<span class="tag g" style="margin-left:6px">及时</span></div></div>
+            <div class="tl-item on"><div class="tt">14:58:12</div><div class="tx"><b>第三幕指令提交</b>　双机组分区与频点纪律完整<span class="tag g" style="margin-left:6px">通过</span></div></div>
+            <div class="tl-item" style="padding-bottom:0"><div class="tt">15:26:40</div><div class="tx"><b>交卷</b>　用时 55 分 32 秒 · 提前交卷</div></div>
+          </div>
+          <div class="hair"></div>
+          <div class="xs dim mb8">考生第三幕指令正文</div>
+          <div class="card-note" style="border-style:solid;background:#fbfbf8;font-size:11.5px">
+            UAV-02、UAV-05 注意，我是指挥员。现命你组自松岭镇北侧起飞，UAV-02 沿火线东段、UAV-05 沿西段分区侦察，高度 120 米，频点 3，注意规避烟羽，T+20 前回传火线全幅画面并报告飞火落点。收到请复述。
+          </div>
+          <div class="flex gap6 mt12">
+            <span class="tag line">截图 6 张</span><span class="tag line">抓拍 12 张</span><span class="tag line">操作 87 条</span>
+            <a href="#" style="margin-left:auto;font-size:11px;color:var(--brand)">导出佐证包</a>
+          </div>
+          <div class="grid g4 mt12" style="gap:8px">
+            <div class="shot"><span class="mono">14:35</span><b>首批起飞</b></div>
+            <div class="shot"><span class="mono">14:48</span><b>火点判读</b></div>
+            <div class="shot"><span class="mono">14:52</span><b>风向突变</b></div>
+            <div class="shot"><span class="mono">14:58</span><b>指令下达</b></div>
+          </div>
+        </div>
+
+        <div class="flex col gap12">
+          <div class="card">
+            <div class="card-head"><h3>第一轨 · 机器客观判</h3><div class="right"><span class="tag g">42 / 45</span></div></div>
+            <table class="tb tight">
+              <thead><tr><th>判定项</th><th>结论</th><th class="num">得分</th></tr></thead>
+              <tbody>
+                <tr><td>首批起飞时限（≤5 分钟）</td><td><span class="tag g">4 分 12 秒</span></td><td class="num">10</td></tr>
+                <tr><td>任务书要素完整性（7 项）</td><td><span class="tag a">6 / 7</span></td><td class="num">12</td></tr>
+                <tr><td>复述确认闭环</td><td><span class="tag g">完整</span></td><td class="num">10</td></tr>
+                <tr><td>状态确认间隔（≤60 秒）</td><td><span class="tag g">38 秒</span></td><td class="num">6</td></tr>
+                <tr><td>禁用措辞检测</td><td><span class="tag g">无命中</span></td><td class="num">4</td></tr>
+              </tbody>
+            </table>
+            <div class="hair"></div>
+            <div class="flex between center mb8"><span class="xs dim">第三轨 · 否决项（命中即不达标）</span><span class="tag g">0 项命中</span></div>
+            <div class="tag-row"><span class="tag line">违规指令</span><span class="tag line">拒绝安全叫停</span><span class="tag line">伪造数据</span><span class="tag line">违反飞管法规</span></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>第二轨 · 考官主观判</h3><div class="right"><span class="tag line">双评 2 人</span></div></div>
+            <div class="dim"><span class="nm">态势判断合理性</span><span class="sc">9.0 / 10</span></div>
+            <div class="bar mb8"><i style="width:90%"></i></div>
+            <div class="dim"><span class="nm">优先级与取舍</span><span class="sc">8.5 / 10</span></div>
+            <div class="bar mb8"><i style="width:85%"></i></div>
+            <div class="dim"><span class="nm">指令规范与术语</span><span class="sc">9.5 / 10</span></div>
+            <div class="bar mb8"><i style="width:95%"></i></div>
+            <div class="dim"><span class="nm">临机决断与抗压</span><span class="sc">8.0 / 10</span></div>
+            <div class="bar mb8"><i style="width:80%"></i></div>
+            <div class="dim"><span class="nm">协同与信息通报</span><span class="sc">9.5 / 15</span></div>
+            <div class="bar mb8"><i class="amber" style="width:63%"></i></div>
+            <div class="hair"></div>
+            <div class="flex between center">
+              <div class="flex gap16">
+                <div><div class="xs dim">考官 A</div><div class="sm mono">84.5</div></div>
+                <div><div class="xs dim">考官 B</div><div class="sm mono">82.0</div></div>
+                <div><div class="xs dim">分差</div><div class="sm mono">2.5</div></div>
+              </div>
+              <a class="btn sm" href="#">提交复核</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span><b>ERCCS-05</b> 评分台</span><span>双评未完成不得出总分 · 分差超阈值转仲裁</span><span>内网运行 · 同步 16:20</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  .shot{
+    height:56px;border:1px solid var(--line);border-radius:5px;
+    background:linear-gradient(135deg,#eef1e8,#e6ece1);
+    display:flex;flex-direction:column;justify-content:flex-end;padding:6px 8px;gap:1px;
+  }
+  .shot .mono{font-size:9px;color:var(--ink-4)}
+  .shot b{font-size:10.5px;color:var(--ink-2);font-weight:500}
+</style>
+<script src="../assets/app.js"></script>
+</body>
+</html>
+
