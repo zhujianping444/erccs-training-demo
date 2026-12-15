@@ -36,15 +36,27 @@
   };
 
   var NAV = [
-    { group: '总览', items: [
-      { no: '00', id: 'index', name: '功能导航', file: '00_index.html', icon: 'dash' },
+    { group: '体验入口', items: [
+      { no: 'Q', id: 'quickstart', name: '培训考试体验', file: 'quickstart.html', icon: 'play' },
+      { no: '01', id: 'login', name: '登录与候考', file: '01_login.html', icon: 'user' },
+      { no: '00', id: 'index', name: '首页体验入口', file: '00_index.html', icon: 'dash' },
+      { no: 'D', id: 'dashboard', name: '原功能导航目录', file: '00_dashboard.html', icon: 'dash' }
+    ]},
+    { group: '平台总览', items: [
       { no: '02', id: 'overview', name: '平台总览', file: '02_overview.html', icon: 'map' }
     ]},
     { group: '教学端 · 教师与学员', items: [
       { no: '03', id: 'course', name: '教材与课程', file: '03_course.html', icon: 'book' },
       { no: '04', id: 'teach', name: '演示控制台', file: '04_teach.html', icon: 'play' },
       { no: '05', id: 'train', name: '学员跟练', file: '05_train.html', icon: 'follow' },
-      { no: '06', id: 'case', name: '想定案例库', file: '06_case.html', icon: 'case' }
+      { no: '06', id: 'case', name: '想定案例库', file: '06_case.html', icon: 'case' },
+      { no: '18', id: 'annotate', name: '分步讲解与标注', file: '18_annotate.html', icon: 'book' },
+      { no: '19', id: 'sim', name: '态势推演与注入', file: '19_sim.html', icon: 'play' },
+      { no: '20', id: 'mission', name: '任务规划与编组', file: '20_mission.html', icon: 'map' },
+      { no: '21', id: 'command', name: '指令与复述确认', file: '21_command.html', icon: 'follow' },
+      { no: '22', id: 'method', name: '方法论工具箱', file: '22_method.html', icon: 'case' },
+      { no: '23', id: 'quiz', name: '随堂测评与作业', file: '23_quiz.html', icon: 'paper' },
+      { no: '24', id: 'material', name: '讲义与材料生成', file: '24_material.html', icon: 'book' }
     ]},
     { group: '考核端 · 考试与判分', items: [
       { no: '07', id: 'bank', name: '题库管理', file: '07_bank.html', icon: 'bank' },
@@ -53,15 +65,20 @@
       { no: '10', id: 'monitor', name: '考场监控', file: '10_monitor.html', icon: 'monitor' },
       { no: '11', id: 'exam', name: '考生操作台', file: '11_exam.html', icon: 'user' },
       { no: '12', id: 'score', name: '评分台', file: '12_score.html', icon: 'score' },
-      { no: '13', id: 'replay', name: '复盘与档案', file: '13_replay.html', icon: 'replay' }
+      { no: '13', id: 'replay', name: '复盘与档案', file: '13_replay.html', icon: 'replay' },
+      { no: '25', id: 'engine', name: '推演引擎与编排', file: '25_engine.html', icon: 'sys' },
+      { no: '26', id: 'intel', name: '情报研判与态势', file: '26_intel.html', icon: 'map' },
+      { no: '27', id: 'pressure', name: '临机决断与时限', file: '27_pressure.html', icon: 'monitor' },
+      { no: '28', id: 'evidence', name: '佐证包与证据链', file: '28_evidence.html', icon: 'replay' },
+      { no: '29', id: 'appeal', name: '复核与申诉仲裁', file: '29_appeal.html', icon: 'score' },
+      { no: '31', id: 'cert', name: '成绩发布与证书', file: '31_cert.html', icon: 'class' }
     ]},
     { group: '数据与保障', items: [
       { no: '14', id: 'analytics', name: '分析与画像', file: '14_analytics.html', icon: 'chart' },
       { no: '15', id: 'device', name: '设备与链路', file: '15_device.html', icon: 'device' },
-      { no: '16', id: 'class', name: '班级与学员', file: '16_class.html', icon: 'class' }
-    ]},
-    { group: '系统', items: [
-      { no: '17', id: 'system', name: '系统管理', file: '17_system.html', icon: 'sys' }
+      { no: '16', id: 'class', name: '班级与学员', file: '16_class.html', icon: 'class' },
+      { no: '17', id: 'system', name: '系统管理', file: '17_system.html', icon: 'sys' },
+      { no: '30', id: 'review', name: '讲评与错题本', file: '30_review.html', icon: 'chart' }
     ]}
   ];
 
