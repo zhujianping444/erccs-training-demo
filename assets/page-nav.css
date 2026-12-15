@@ -1,0 +1,15 @@
+.global-page-nav{position:relative;z-index:1000;font-family:Arial,"Microsoft YaHei",sans-serif;font-size:14px}
+.global-page-nav>summary{list-style:none;cursor:pointer;border:1px solid #6c8b7d;border-radius:8px;padding:7px 12px;color:#fff;background:#214c3d;font-weight:600;white-space:nowrap}
+.global-page-nav>summary::-webkit-details-marker{display:none}
+.global-page-nav>summary:after{content:" ▾";font-size:11px}
+.global-page-nav[open]>summary{background:#2b634e}
+.global-page-nav .page-nav-panel{position:absolute;right:0;top:calc(100% + 8px);width:min(900px,calc(100vw - 28px));max-height:min(72vh,680px);overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:18px;background:#fff;color:#18251e;border:1px solid #dfe6e0;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.2)}
+.global-page-nav .page-nav-group{min-width:0}
+.global-page-nav h3{margin:0 0 8px;color:#14664f;font-size:14px}
+.global-page-nav .page-nav-group a{display:block;text-decoration:none;color:#33443a;font-size:13px;padding:6px 8px;border-radius:6px}
+.global-page-nav .page-nav-group a:hover{background:#eef5f0;color:#105b43}
+.global-page-nav .page-nav-home{border-top:1px solid #e4e9e5;margin-top:8px;padding-top:8px}
+.global-page-nav.is-floating{position:fixed;top:14px;right:16px}
+.global-page-nav.is-floating .page-nav-panel{position:fixed;top:58px;right:14px}
+@media(max-width:700px){.global-page-nav .page-nav-panel{grid-template-columns:1fr 1fr;gap:12px;padding:14px}.global-page-nav.is-floating .page-nav-panel{top:54px;right:10px;width:calc(100vw - 20px);max-height:78vh}.global-page-nav.is-floating{top:10px;right:10px}}
+@media(max-width:420px){.global-page-nav .page-nav-panel{grid-template-columns:1fr}}
