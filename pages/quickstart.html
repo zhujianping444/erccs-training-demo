@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102820">
+<title>ERCCS 培训与考试体验版</title>
+<style>
+:root{--green:#14664f;--dark:#102820;--paper:#f5f7f4;--line:#e0e6e1;--muted:#66756d;--orange:#a95a20;--blue:#22618d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:#17231d;font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;line-height:1.6}
+a{color:inherit}.top{background:var(--dark);color:#fff;padding:16px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:700;font-size:18px}.tag{font-size:12px;color:#c9ddd1;border:1px solid #547267;border-radius:20px;padding:4px 10px}
+main{max-width:1120px;margin:28px auto;padding:0 20px}.hero{background:linear-gradient(120deg,#123b30,#1e6c50);color:#fff;border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.hero h1{margin:0 0 8px;font-size:30px}.hero p{margin:0;color:#dbe9e1;max-width:700px}.hero-note{background:#ffffff1b;border:1px solid #ffffff38;border-radius:12px;padding:14px 18px;min-width:180px}
+nav{display:flex;gap:8px;margin:22px 0 16px;flex-wrap:wrap}.tab,.button{border:1px solid var(--line);background:white;color:#26352d;border-radius:9px;padding:10px 15px;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block}
+.tab[aria-selected=true],.button.primary{background:var(--green);border-color:var(--green);color:white}.tab:hover,.button:hover{filter:brightness(.97)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0}.panel h2{font-size:20px;margin:0 0 6px}.muted{color:var(--muted);font-size:14px;margin:0 0 16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{border:1px solid var(--line);border-radius:12px;padding:17px;background:#fff}.card h3{margin:4px 0 7px;font-size:16px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}.num{color:var(--green);font-weight:700;font-size:13px}
+.progress-wrap{display:flex;align-items:center;gap:12px;margin:16px 0}.bar{height:9px;background:#e8eee9;border-radius:9px;flex:1;overflow:hidden}.bar span{display:block;height:100%;background:#238161;width:0%;transition:width .2s}
+.notice{background:#f5f8f6;border-left:4px solid var(--green);padding:12px 14px;color:#45534b;font-size:13px;border-radius:5px;margin-top:14px}
+fieldset{border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:15px}legend{font-weight:700;padding:0 7px}.option{display:flex;gap:9px;align-items:flex-start;padding:8px;border-radius:7px;cursor:pointer}.option:hover{background:#f4f8f5}.option input{margin-top:5px;accent-color:var(--green)}
+.feedback{padding:14px;border-radius:10px;margin-top:14px;background:#f0f7f3;white-space:pre-line}.feedback.error{background:#fff4eb;color:#814316}
+.history-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.hidden{display:none!important}
+footer{font-size:12px;color:var(--muted);padding:16px 0 28px}.footer-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:700px){main{margin:16px auto;padding:0 13px}.top{padding:14px 16px;align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding:22px}.hero h1{font-size:24px}.cards{grid-template-columns:1fr}.panel{padding:17px}.history-row{flex-direction:column;gap:2px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">ERCCS · 应急救援培训考试</div><span class="tag">网页演示版 · 无需安装</span></header>
+<main>
+<section class="hero">
+  <div><h1>无人机灾情侦察基础</h1><p>这是一个可点击、可答题的简易体验页面。先看学习要点，再完成 5 道练习题，系统会显示分数并把记录保存在当前浏览器。</p></div>
+  <div class="hero-note"><strong>体验进度</strong><br><span id="heroProgress">已完成 0 / 3 个学习步骤</span></div>
+</section>
+<nav aria-label="体验页面导航">
+  <button class="tab" data-view-target="course" aria-selected="true">学习课程</button>
+  <button class="tab" data-view-target="exam" aria-selected="false">随堂练习</button>
+  <button class="tab" data-view-target="records" aria-selected="false">成绩记录</button>
+</nav>
+
+<section class="view panel" id="course">
+  <h2>学习课程</h2><p class="muted">完成下面三个学习步骤。点“标记已学习”后，本浏览器会记住你的进度。</p>
+  <div class="progress-wrap"><strong id="courseProgressText">0 / 3 已完成</strong><div class="bar"><span id="courseProgressBar"></span></div></div>
+  <div class="cards">
+    <article class="card"><span class="num">步骤 1</span><h3>任务前准备</h3><p>核对任务要求、设备状态、通信方式和现场安全边界。</p><button class="button complete-step" data-step="0">标记已学习</button></article>
+    <article class="card"><span class="num">步骤 2</span><h3>灾情侦察</h3><p>按任务计划采集现场信息，注意避开危险区域并保持通信。</p><button class="button complete-step" data-step="1">标记已学习</button></article>
+    <article class="card"><span class="num">步骤 3</span><h3>信息回传</h3><p>清楚说明位置、观察到的情况和信息时间，交由指挥人员研判。</p><button class="button complete-step" data-step="2">标记已学习</button></article>
+  </div>
+  <div class="notice">本页面仅供软件功能体验和课堂练习。实际飞行和救援任务必须遵守本单位规程、现场指挥和设备说明。</div>
+  <p style="margin:18px 0 0"><button class="button primary" data-go-view="exam">进入 5 题练习</button></p>
+</section>
+
+<section class="view panel hidden" id="exam">
+  <h2>随堂练习</h2><p class="muted">请选择每题一个答案，提交后即可查看得分和参考说明。</p>
+  <form id="quizForm">
+    <div id="questions"></div>
+    <button class="button primary" type="submit">提交答案并查看分数</button>
+  </form>
+  <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+</section>
+
+<section class="view panel hidden" id="records">
+  <h2>成绩记录</h2><p class="muted">记录保存在当前浏览器中。换电脑或清理浏览器数据后，记录不会同步。</p>
+  <div id="history"></div>
+  <button class="button" id="clearData">清除本机演示记录</button>
+</section>
+
+<footer>
+  演示版说明：这里没有真实账号和服务器数据库。学习进度与练习分数仅保存在你当前使用的浏览器中。
+  <div class="footer-links"><a href="00_index.html">打开原有功能导航目录</a><a href="../">返回平台首页</a></div>
+</footer>
+</main>
+<script>
+(function(){
+  "use strict";
+  var progressKey="erccs-quick-demo-progress-v1";
+  var recordsKey="erccs-quick-demo-records-v1";
+  var questions=[
+    {q:"起飞前，应该优先做什么？",o:["检查设备、电量、任务要求和现场安全条件","直接起飞以节省时间","只查看遥控器屏幕"],a:0,r:"先按任务和单位流程完成设备与现场检查。"},
+    {q:"侦察过程中发现现场情况与预案不同，应该怎么做？",o:["继续执行原路线，不必报告","按现场指挥和安全预案处理，并及时报告变化","自行扩大任务范围"],a:1,r:"现场变化应及时报告，并遵循指挥和安全预案。"},
+    {q:"向指挥人员回传一条有效的灾情信息，最好包含什么？",o:["只说“情况严重”","位置、观察到的情况和信息时间","只发送一张没有说明的图片"],a:1,r:"说明位置、具体观察和时间，便于指挥人员判断。"},
+    {q:"设备出现通信或电量告警时，练习中应优先依据什么处理？",o:["安全预案、设备说明和指挥要求","忽略提示继续任务","让无关人员操作设备"],a:0,r:"按照既定安全预案、设备说明和指挥要求处理告警。"},
+    {q:"完成侦察后，怎样结束任务比较合适？",o:["确认任务结束，回报结果并按流程整理记录","关闭页面即可，不需要回报","把设备交给下一位后离开"],a:0,r:"完成后应回报结果，并按单位流程整理任务记录。"}
+  ];
+  function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback}catch(e){return fallback}}
+  function write(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
+  function showView(id){
+    document.querySelectorAll(".view").forEach(function(v){v.classList.toggle("hidden",v.id!==id)});
+    document.querySelectorAll(".tab").forEach(function(b){b.setAttribute("aria-selected",String(b.dataset.viewTarget===id))});
+    if(id==="records")renderHistory();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+  document.querySelectorAll(".tab").forEach(function(b){b.addEventListener("click",function(){showView(b.dataset.viewTarget)})});
+  document.querySelectorAll("[data-go-view]").forEach(function(b){b.addEventListener("click",function(){showView(b.dataset.goView)})});
+  function renderProgress(){
+    var done=read(progressKey,[]);
+    document.querySelectorAll(".complete-step").forEach(function(b){var yes=done.indexOf(Number(b.dataset.step))>=0;b.textContent=yes?"已完成 ✓":"标记已学习";b.classList.toggle("primary",yes)});
+    var n=done.length,percent=Math.round(n/3*100);
+    document.getElementById("courseProgressText").textContent=n+" / 3 已完成";
+    document.getElementById("courseProgressBar").style.width=percent+"%";
+    document.getElementById("heroProgress").textContent="已完成 "+n+" / 3 个学习步骤";
+  }
+  document.querySelectorAll(".complete-step").forEach(function(b){b.addEventListener("click",function(){var done=read(progressKey,[]),step=Number(b.dataset.step);var i=done.indexOf(step);if(i<0)done.push(step);else done.splice(i,1);write(progressKey,done);renderProgress()})});
+  function renderQuestions(){
+    var target=document.getElementById("questions");
+    questions.forEach(function(item,i){
+      var field=document.createElement("fieldset");
+      var legend=document.createElement("legend");legend.textContent=(i+1)+". "+item.q;field.appendChild(legend);
+      item.o.forEach(function(opt,j){
+        var label=document.createElement("label");label.className="option";
+        var input=document.createElement("input");input.type="radio";input.name="q"+i;input.value=String(j);
+        var span=document.createElement("span");span.textContent=opt;label.appendChild(input);label.appendChild(span);field.appendChild(label);
+      });
+      target.appendChild(field);
+    });
+  }
+  function renderHistory(){
+    var box=document.getElementById("history"),items=read(recordsKey,[]);
+    if(!items.length){box.innerHTML='<p class="muted">还没有练习记录。完成一次练习后，分数会显示在这里。</p>';return}
+    box.innerHTML=items.slice().reverse().map(function(x){return '<div class="history-row"><span>'+x.time+'</span><strong>'+x.score+' 分（'+x.correct+'/5 题答对）</strong></div>'}).join("");
+  }
+  document.getElementById("quizForm").addEventListener("submit",function(ev){
+    ev.preventDefault();var score=0,answered=0,lines=[];
+    questions.forEach(function(q,i){var selected=document.querySelector('input[name="q'+i+'"]:checked');if(selected){answered++;if(Number(selected.value)===q.a)score++}});
+    var box=document.getElementById("feedback");
+    if(answered<questions.length){box.className="feedback error";box.textContent="你还有题目没有选择，请检查后再提交。";return}
+    var details=questions.map(function(q,i){var selected=Number(document.querySelector('input[name="q'+i+'"]:checked').value);var correct=selected===q.a;return (i+1)+". "+(correct?"回答正确":"参考答案："+q.o[q.a])+"。"+q.r});
+    var result={score:score*20,correct:score,time:new Date().toLocaleString("zh-CN")};
+    var records=read(recordsKey,[]);records.push(result);write(recordsKey,records.slice(-20));
+    box.className="feedback";box.textContent="本次得分："+result.score+" 分（"+score+"/5 题答对）\n\n"+details.join("\n");
+    renderHistory();
+  });
+  document.getElementById("clearData").addEventListener("click",function(){if(window.confirm("确定清除这台设备浏览器里保存的学习进度和练习分数吗？")){localStorage.removeItem(progressKey);localStorage.removeItem(recordsKey);renderProgress();renderHistory()}});
+  renderQuestions();renderProgress();renderHistory();
+})();
+</script>
+</body>
+</html>
